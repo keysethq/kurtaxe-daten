@@ -16,7 +16,7 @@
       "inForce": "2026-01-01",
       "changedOn": "2026-10-15",
       "sha256": "2afae55e265bc9cd829684eb37bba9eb1ed34e6c29210b69a4b98e46d3b27431",
-      "verifiedOn": "2026-11-16",
+      "verifiedOn": "2026-11-23",
       "ocr": [
         {
           "where": "businessLevy.payer",
@@ -185,9 +185,9 @@
       "title": "Amt Büsum-Wesselburen, Ortsrecht der Gemeinde Büsumer Deichhausen",
       "url": "https://www.amt-buesum-wesselburen.de/angehoerige-gemeinden/buesumer-deichhausen/ortsrecht/",
       "kind": "municipality",
-      "changedOn": "2026-11-16",
-      "sha256": "61d0ae8264bc7f765931b2716d13e849898177698d2235ff397d0d09970e622e",
-      "verifiedOn": "2026-11-16"
+      "changedOn": "2026-11-23",
+      "sha256": "49608fff1cf8cf91698ab4f97cccc4b2bf6d7d6b42b66b72261a5fbc8974b91f",
+      "verifiedOn": "2026-11-23"
     },
     "bnetza": {
       "title": "Bundesnetzagentur, Gebiete mit Registrierungsverfahren für Kurzzeitvermietung",
@@ -195,7 +195,7 @@
       "kind": "federal",
       "changedOn": "2026-11-02",
       "sha256": "7f933e999019720023f3efcb832586f684c8164ecfae17b86701bd527113307b",
-      "verifiedOn": "2026-11-16"
+      "verifiedOn": "2026-11-23"
     }
   },
   "levy": null,

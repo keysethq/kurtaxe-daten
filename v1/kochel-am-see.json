@@ -15,7 +15,7 @@
       "kind": "municipality",
       "inForce": "2026-01-01",
       "sha256": "b27629c4d2bea440af326cde497fdeb13fd7c13387544a197e954a6d75ecd003",
-      "verifiedOn": "2026-11-18",
+      "verifiedOn": "2026-11-23",
       "changedOn": "2026-10-15"
     },
     "satzung2027": {
@@ -24,7 +24,7 @@
       "kind": "municipality",
       "inForce": "2027-01-01",
       "sha256": "544c2c3166ebee0fa2b0928ebd27f2848334c6a86ef16a85f2f46c1179ca1266",
-      "verifiedOn": "2026-11-18",
+      "verifiedOn": "2026-11-23",
       "changedOn": "2026-11-13"
     },
     "bnetza": {
@@ -32,7 +32,7 @@
       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/Kurzzeitvermietung/_func/Area-Liste-xls.html?nn=686258",
       "kind": "federal",
       "sha256": "7f933e999019720023f3efcb832586f684c8164ecfae17b86701bd527113307b",
-      "verifiedOn": "2026-11-18",
+      "verifiedOn": "2026-11-23",
       "changedOn": "2026-11-02"
     },
     "auskunft": {
@@ -42,7 +42,7 @@
       "text": "Der Beitrag beträgt pro Aufenthaltstag ab dem 01.01.2027 1. für Personen ab dem vollendeten 16. Lebensjahr 2,75 € 2. für Kinder und Jugendliche ab dem vollendeten 6. Lebensjahr bis zum vollendeten 16. Lebensjahr 2,00 €",
       "changedOn": "2026-11-18",
       "sha256": "9dc780c3c20d02d6d46784c8e7c4f03b473adf9ef2b65cacaa08fb295df3e82c",
-      "verifiedOn": "2026-11-18"
+      "verifiedOn": "2026-11-23"
     }
   },
   "levy": {
