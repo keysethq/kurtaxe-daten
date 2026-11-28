@@ -15,15 +15,24 @@
       "kind": "municipality",
       "inForce": "2023-07-01",
       "sha256": "25f26b0078f03b92faae83586ee532a954081fce0b30d86474b5bea14ab835bb",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-11-27",
       "changedOn": "2026-10-14"
+    },
+    "bote2027": {
+      "title": "Adam-Riese-Bote der Stadt Bad Staffelstein vom 19.11.2026: Änderung der Satzung für die Erhebung eines Kurbeitrages (KBS), in Kraft ab 01.01.2027",
+      "url": "https://www.bad-staffelstein.de/de-wAssets/docs/pdf/bad-kurier/2026-11-19_ar-bote.pdf",
+      "kind": "municipality",
+      "inForce": "2027-01-01",
+      "sha256": "1e47a27fd0f18500d1c6489ca63e979a238c5a6bddb9cd4114839940eb19231f",
+      "verifiedOn": "2026-11-27",
+      "changedOn": "2026-11-27"
     },
     "bnetza": {
       "title": "Bundesnetzagentur, Gebiete mit Registrierungsverfahren für Kurzzeitvermietung",
       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/Kurzzeitvermietung/_func/Area-Liste-xls.html?nn=686258",
       "kind": "federal",
       "sha256": "7f933e999019720023f3efcb832586f684c8164ecfae17b86701bd527113307b",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-11-27",
       "changedOn": "2026-11-02"
     },
     "fvb": {
@@ -33,7 +42,7 @@
       "inForce": "1991-01-01",
       "changedOn": "2026-10-15",
       "sha256": "78a353ab17664f8020771364b2838d6565c5d3f17e5f575cf727adbd08024916",
-      "verifiedOn": "2026-11-23"
+      "verifiedOn": "2026-11-27"
     }
   },
   "levy": {
@@ -61,7 +70,12 @@
             ],
             "adult": {
               "cents": 250,
-              "quote": "Im Kurbezirk I beträgt der Beitrag pro Aufenthaltstag 1. für Personen ab dem vollendeten 18. Lebensjahr 2,50 €,"
+              "quote": "Im Kurbezirk I beträgt der Beitrag pro Aufenthaltstag 1. für Personen ab dem vollendeten 18. Lebensjahr 2,50 €,",
+              "next": {
+                "cents": 300,
+                "quote": "Im Kurbezirk I beträgt der Beitrag pro Aufenthaltstag 1. für Personen ab dem vollendeten 18. Lebensjahr 3,00 €,",
+                "source": "bote2027"
+              }
             },
             "children": [
               {
@@ -72,7 +86,12 @@
               {
                 "underAge": 18,
                 "cents": 175,
-                "quote": "2. für Jugendliche ab dem vollendeten 14. Lebensjahr bis zum vollendeten 18. Lebensjahr 1,75 €."
+                "quote": "2. für Jugendliche ab dem vollendeten 14. Lebensjahr bis zum vollendeten 18. Lebensjahr 1,75 €.",
+                "next": {
+                  "cents": 250,
+                  "quote": "2. für Jugendliche ab dem vollendeten 14. Lebensjahr bis zum vollendeten 18. Lebensjahr 2,50 €.",
+                  "source": "bote2027"
+                }
               }
             ]
           }
@@ -95,7 +114,12 @@
             ],
             "adult": {
               "cents": 200,
-              "quote": "Im Kurbezirk II beträgt der Beitrag pro Aufenthaltstag 1. für Personen ab dem vollendeten 18. Lebensjahr 2,00 €,"
+              "quote": "Im Kurbezirk II beträgt der Beitrag pro Aufenthaltstag 1. für Personen ab dem vollendeten 18. Lebensjahr 2,00 €,",
+              "next": {
+                "cents": 250,
+                "quote": "Im Kurbezirk II beträgt der Beitrag pro Aufenthaltstag 1. für Personen ab dem vollendeten 18. Lebensjahr 2,50 €,",
+                "source": "bote2027"
+              }
             },
             "children": [
               {
@@ -106,7 +130,12 @@
               {
                 "underAge": 18,
                 "cents": 150,
-                "quote": "2. für Jugendliche ab dem vollendeten 14. Lebensjahr bis zum vollendeten 18. Lebensjahr 1,50 €."
+                "quote": "2. für Jugendliche ab dem vollendeten 14. Lebensjahr bis zum vollendeten 18. Lebensjahr 1,50 €.",
+                "next": {
+                  "cents": 200,
+                  "quote": "2. für Jugendliche ab dem vollendeten 14. Lebensjahr bis zum vollendeten 18. Lebensjahr 2,00 €.",
+                  "source": "bote2027"
+                }
               }
             ]
           }
@@ -133,7 +162,13 @@
         "quote": "3. Unmittelbare Verwandte von Ortsansässigen (Eltern, Kinder, Großeltern, Enkel, Geschwister und deren Kinder, Schwiegereltern), die bei diesen zu Besuch weilen, ohne ein Entgelt dafür zu zahlen."
       }
     ],
-    "remarks": [],
+    "remarks": [
+      {
+        "text": "Ab 2027 wird der Kurbeitrag für höchstens 28 statt 21 Tage pro Jahr berechnet, auch über mehrere Aufenthalte im Kalenderjahr.",
+        "quote": "wird längstens für 28 Tage pro Jahr berechnet. Dies gilt auch für mehrere Aufenthalte im Kalenderjahr.",
+        "source": "bote2027"
+      }
+    ],
     "hostDuty": {
       "text": "Wer Gäste beherbergt, erhebt den Kurbeitrag beim Gast und haftet neben dem Gast gegenüber der Stadt für den Eingang.",
       "quote": "Die Inhaber der Beherbergungsbetriebe sind weiterhin verpflichtet, den Kurbeitrag von den Beitragspflichtigen einzuheben und haften neben den Beitragspflichtigen der Stadt gegenüber für den Eingang des Beitrages als Gesamtschuldner."
@@ -146,6 +181,12 @@
       "text": "Gemeldet wird elektronisch über das kostenlose Verfahren der Stadt; Betriebe mit weniger als 10 Betten dürfen stattdessen den besonderen Meldeschein nutzen.",
       "quote": "Soweit natürliche oder juristische Personen, die Kurbeitragspflichtige beherbergen oder ihnen Wohnraum überlassen, nicht den von der Stadt Bad Staffelstein kostenfrei zur Verfügung gestellten elektronischen Übermittlungsweg nutzen, kann die Übermittlung bei Betrieben mit weniger als 10 Betten auch schriftlich mittels besonderem Meldeschein (Abs. 4) erfolgen.",
       "source": "satzung"
+    },
+    "change": {
+      "from": "2027-01-01",
+      "text": "Ab dem 1. Januar 2027 steigt der Kurbeitrag auf 3,00 € für Erwachsene und 2,50 € für Jugendliche im Kurbezirk I sowie auf 2,50 € für Erwachsene und 2,00 € für Jugendliche im Kurbezirk II.",
+      "quote": "Diese Satzung tritt am 1.1.2027 in Kraft.",
+      "source": "bote2027"
     }
   },
   "lodgingTax": null,
@@ -233,7 +274,14 @@
         "children": [
           0,
           175
-        ]
+        ],
+        "next": {
+          "adult": 300,
+          "children": [
+            0,
+            250
+          ]
+        }
       }
     ],
     "zones": [
@@ -252,7 +300,14 @@
             "children": [
               0,
               175
-            ]
+            ],
+            "next": {
+              "adult": 300,
+              "children": [
+                0,
+                250
+              ]
+            }
           }
         ]
       },
@@ -271,10 +326,21 @@
             "children": [
               0,
               150
-            ]
+            ],
+            "next": {
+              "adult": 250,
+              "children": [
+                0,
+                200
+              ]
+            }
           }
         ]
       }
-    ]
+    ],
+    "change": {
+      "from": "2027-01-01",
+      "label": "ab 1. Januar 2027"
+    }
   }
 }

@@ -136,6 +136,28 @@
       "url": "https://keyset.cloud/kurtaxe/bad-saeckingen/"
     },
     {
+      "slug": "bad-staffelstein",
+      "name": "Bad Staffelstein",
+      "ags": "09478165",
+      "kind": "kurtaxe",
+      "from": "2027-01-01",
+      "adultCents": {
+        "before": 250,
+        "after": 300
+      },
+      "familyWeekCents": {
+        "before": 3500,
+        "after": 4200
+      },
+      "text": "Ab dem 1. Januar 2027 steigt der Kurbeitrag auf 3,00 € für Erwachsene und 2,50 € für Jugendliche im Kurbezirk I sowie auf 2,50 € für Erwachsene und 2,00 € für Jugendliche im Kurbezirk II.",
+      "quote": "Diese Satzung tritt am 1.1.2027 in Kraft.",
+      "source": {
+        "title": "Adam-Riese-Bote der Stadt Bad Staffelstein vom 19.11.2026: Änderung der Satzung für die Erhebung eines Kurbeitrages (KBS), in Kraft ab 01.01.2027",
+        "url": "https://www.bad-staffelstein.de/de-wAssets/docs/pdf/bad-kurier/2026-11-19_ar-bote.pdf"
+      },
+      "url": "https://keyset.cloud/kurtaxe/bad-staffelstein/"
+    },
+    {
       "slug": "bad-steben",
       "name": "Bad Steben",
       "ags": "09475112",
@@ -240,6 +262,28 @@
         "url": "https://www.landkreis-wittmund.de/media/custom/3105_4374_1.PDF?1782810329"
       },
       "url": "https://keyset.cloud/kurtaxe/esens/"
+    },
+    {
+      "slug": "fulda",
+      "name": "Stadt Fulda",
+      "ags": "06631009",
+      "kind": "kurtaxe",
+      "from": "2027-01-01",
+      "adultCents": {
+        "before": 200,
+        "after": 300
+      },
+      "familyWeekCents": {
+        "before": 2800,
+        "after": 4200
+      },
+      "text": "Ab dem 1. Januar 2027 steigt der Tourismusbeitrag von 2,00 € auf 3,00 € je Person und Übernachtung.",
+      "quote": "Diese Satzung tritt am 1. Januar 2027 in Kraft.",
+      "source": {
+        "title": "Satzung über die Erhebung eines Tourismusbeitrages im Gebiet der Stadt Fulda (Tourismusbeitragssatzung), Stadtverordnetenversammlung 01.10.2026, ausgefertigt 01.10.2026, in Kraft ab 01.01.2027",
+        "url": "https://www.tourismus-fulda.de/d67/planen/tourist-info/tourismusbeitrag/2026_09_03_Satzung_%C3%BCber_die_Erhebung_eines_Tourismusbeitrages_Version_2027.pdf"
+      },
+      "url": "https://keyset.cloud/kurtaxe/fulda/"
     },
     {
       "slug": "grassau",
@@ -504,6 +548,18 @@
       }
     },
     {
+      "slug": "bad-pyrmont",
+      "name": "Stadt Bad Pyrmont",
+      "ags": "03252003",
+      "from": "2027-01-01",
+      "text": "4,00 € statt 3,40 € je Tag und Person ab 18 Jahren (Menschen mit einem Grad der Behinderung von mindestens 50: 3,50 € statt 3,00 €), Jahreskurkarte 168,00 € statt 142,80 € (mit Grad der Behinderung ab 50: 147,00 € statt 126,00 €), und der niedrigere Satz für mitreisende Ehe- und Lebenspartner und volljährige Kinder entfällt.",
+      "quote": "Diese Verordnung tritt am 1. Januar 2027 in Kraft.",
+      "source": {
+        "title": "Verordnung zur Änderung der Verordnung über den Kurbeitrag im Staatsbad Pyrmont vom 14. Juli 2026, Nds. GVBl. 2026 Nr. 62 vom 17. Juli 2026, in Kraft ab 01.01.2027",
+        "url": "https://www.verkuendung-niedersachsen.de/api/ndsgvbl/2026/62/0/nds-gvbl-2026-62.pdf"
+      }
+    },
+    {
       "slug": "furtwangen-im-schwarzwald",
       "name": "Stadt Furtwangen im Schwarzwald",
       "ags": "08326017",
@@ -561,6 +617,18 @@
       "source": {
         "title": "Satzung über die Erhebung einer Kurtaxe (Kurtaxesatzung - KTS) der Gemeinde Oberharmersbach vom 20.07.2026, in Kraft ab 01.01.2027",
         "url": "https://www.oberharmersbach.de/fileadmin/Dateien/Dateien/Konus/Kurtaxesatzung_ab_01.01.2027.pdf"
+      }
+    },
+    {
+      "slug": "rheinsberg",
+      "name": "Stadt Rheinsberg",
+      "ags": "12068353",
+      "from": "2027-01-01",
+      "text": "Der Kurbeitrag heißt Gästebeitrag. Der Satz bleibt bei 1,90 € je Person ab 18 Jahren, der Beitrag wird aber für höchstens 35 Kalendertage im Jahr berechnet. Die Ermäßigung um die Hälfte für Tagungsgäste und für Menschen mit einem Grad der Behinderung von 100 steht nicht mehr in der Satzung.",
+      "quote": "tritt zum 01.01.2027 in Kraft",
+      "source": {
+        "title": "Satzung der Stadt Rheinsberg über die Erhebung eines Gästebeitrages (Gästebeitragssatzung), Stadtverordnetenversammlung 11.05.2026, ausgefertigt 03.07.2026, in Kraft ab 01.01.2027",
+        "url": "https://daten.verwaltungsportal.de/dateien/legalframework/3/7/0/1/0/Gaestebeitragssatzung.pdf"
       }
     },
     {

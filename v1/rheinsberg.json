@@ -1,0 +1,189 @@
+{
+  "license": "https://creativecommons.org/licenses/by/4.0/deed.de",
+  "attribution": "Keyset, keyset.cloud/kurtaxe",
+  "version": 1,
+  "slug": "rheinsberg",
+  "name": "Stadt Rheinsberg",
+  "short": "Rheinsberg",
+  "ags": "12068353",
+  "state": "Brandenburg",
+  "district": "Ostprignitz-Ruppin",
+  "sources": {
+    "satzung": {
+      "title": "Satzung über die Erhebung des Kurbeitrages in der Stadt Rheinsberg (Rheinsberger Kurbeitragssatzung) vom 25.11.2010, Lesefassung Stand 2026 (mit den Änderungen bis zur 7. Änderung vom 20.10.2025)",
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/3/7/0/1/0/LESEFASSUNG_Kurtaxe_Stand_2026.pdf",
+      "kind": "municipality",
+      "inForce": "2026-01-01",
+      "sha256": "cdeedd8529ae9ab10d93f183186e68cff6e5500f57b7b8794baddfc1c2b9103b",
+      "verifiedOn": "2026-11-27",
+      "changedOn": "2026-11-27"
+    },
+    "aenderung7": {
+      "title": "7. Änderung der Satzung über die Erhebung eines Kurbeitrages in der Stadt Rheinsberg (Rheinsberger Kurbeitragssatzung) vom 25.11.2010, ausgefertigt 29.10.2025, in Kraft ab 01.01.2026",
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/3/7/0/1/0/Kurbeitragssatzung_7._Aenderung.pdf",
+      "kind": "municipality",
+      "inForce": "2026-01-01",
+      "sha256": "1d45249af7df485965ea1f745f9b9823b9348af07089bdb26a0e00c028c1941a",
+      "verifiedOn": "2026-11-27",
+      "changedOn": "2026-11-27"
+    },
+    "satzung2027": {
+      "title": "Satzung der Stadt Rheinsberg über die Erhebung eines Gästebeitrages (Gästebeitragssatzung), Stadtverordnetenversammlung 11.05.2026, ausgefertigt 03.07.2026, in Kraft ab 01.01.2027",
+      "url": "https://daten.verwaltungsportal.de/dateien/legalframework/3/7/0/1/0/Gaestebeitragssatzung.pdf",
+      "kind": "municipality",
+      "inForce": "2027-01-01",
+      "sha256": "1163a41e8dd18237035fb9a8e4593a2d7522dda9806482ed0a3b4d4aa3b554ef",
+      "verifiedOn": "2026-11-27",
+      "changedOn": "2026-11-27"
+    },
+    "bnetza": {
+      "title": "Bundesnetzagentur, Gebiete mit Registrierungsverfahren für Kurzzeitvermietung",
+      "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/Kurzzeitvermietung/_func/Area-Liste-xls.html?nn=686258",
+      "kind": "federal",
+      "sha256": "7f933e999019720023f3efcb832586f684c8164ecfae17b86701bd527113307b",
+      "verifiedOn": "2026-11-27",
+      "changedOn": "2026-11-27"
+    }
+  },
+  "levy": {
+    "name": "Kurbeitrag",
+    "source": "satzung",
+    "counting": {
+      "countsDepartureDay": false,
+      "quote": "der Tag der Ankunft und der Tag der Abreise gelten für die Berechnung des Kurbeitrags als ein Tag."
+    },
+    "periods": [
+      {
+        "label": "Ganzjährig",
+        "ranges": [
+          {
+            "from": "01-01",
+            "to": "12-31"
+          }
+        ],
+        "adult": {
+          "cents": 190,
+          "quote": "Jede Person ab dem vollendeten 18. Lebensjahr zahlt im Erhebungsgebiet einen Kurbeitrag in Höhe von 1,90 Euro pro Tag",
+          "source": "aenderung7"
+        },
+        "children": [
+          {
+            "underAge": 18,
+            "cents": 0,
+            "quote": "Kinder und Jugendliche bis zum vollendeten 18. Lebensjahr"
+          }
+        ]
+      }
+    ],
+    "maxNights": null,
+    "exemptions": [
+      {
+        "text": "Gäste, die Einheimische unentgeltlich und ohne Kostenerstattung bei sich aufnehmen, zahlen nichts.",
+        "quote": "Gäste, die von Ortsansässigen unentgeltlich und ohne Kostenerstattung in die häusliche Gemeinschaft aufgenommen werden"
+      },
+      {
+        "text": "Wer sich zur Berufsausbildung oder Berufsausübung im Erhebungsgebiet aufhält, zahlt nichts.",
+        "quote": "Ortsfremde, die sich zur Berufsausbildung oder Berufsausübung im Erhebungsgebiet aufhalten"
+      }
+    ],
+    "remarks": [
+      {
+        "text": "Die Hälfte des Satzes zahlen Gäste, die an Tagungen, Kongressen und Lehrgängen teilnehmen, wenn der Veranstalter die Veranstaltung spätestens 7 Werktage vorher bei der Stadt angezeigt hat.",
+        "quote": "Der in §5 Abs. 2 genannte Kurbeitragssatz ermäßigt sich um die Hälfte für a) Gäste, die an Tagungen, Kongressen und Lehrgängen im Erhebungsgebiet teilnehmen,"
+      },
+      {
+        "text": "Die Hälfte des Satzes zahlen auch schwerbehinderte Menschen mit einem Grad der Behinderung von 100 und eine Begleitperson mit Merkzeichen B im Ausweis.",
+        "quote": "b) schwerbehinderte Menschen mit einem Grad der Behinderung von 100, c) je eine Begleitperson einer der unter Buchstabe b) genannten Personen, sofern die Berechtigung der Mitnahme einer Begleitperson durch entsprechenden Eintrag im Behindertenausweis (Merkzeichen B) nachgewiesen ist."
+      },
+      {
+        "text": "Statt des Tagessatzes kann ein Gast den Jahreskurbeitrag von 66,50 € zahlen; er gilt für das ganze Jahr.",
+        "quote": "Der Beitragsschuldner kann anstelle des nach Tagen berechneten Kurbeitrags einen pauschalen Jahreskurbeitrag zahlen, der zum Aufenthalt während des ganzen Jahres berechtigt. Der Jahreskurbeitrag beträgt 66,50 Euro."
+      },
+      {
+        "text": "Beitragspflichtig sind auch Gäste, die in der Stadt außerhalb der drei anerkannten Erholungsorte Rheinsberg, Kleinzerlang und Flecken Zechlin zu Erholungszwecken übernachten.",
+        "quote": "Beitragspflichtig sind auch Personen, die in der Gemeinde außerhalb des nach § 1 Abs. 1 genannten Gebietes zu Erholungszwecken Unterkunft nehmen, ohne ihren Wohnsitz zu nehmen."
+      },
+      {
+        "text": "Der Gast zahlt den Kurbeitrag spätestens am Ankunftstag für den ganzen Aufenthalt bei dir.",
+        "quote": "Er ist spätestens am Tag der Ankunft für die gesamte Aufenthaltsdauer fällig und an den Quartiergeber zu zahlen."
+      },
+      {
+        "text": "Wer das elektronische Meldescheinsystem der Stadt nutzt, bekommt 1,5 % der eingezogenen und abgeführten Kurbeitragseinnahmen als Entschädigung.",
+        "quote": "erhalten eine Entschädigung in Höhe von 1,5 v. H. der durch sie eingezogenen und abgeführten Summe von Kurbeitragseinnahmen"
+      },
+      {
+        "text": "Ab 2027 heißt der Beitrag Gästebeitrag und wird einschließlich Umsatzsteuer für höchstens 35 Kalendertage im Jahr berechnet: 1,90 € je Person und Aufenthaltstag.",
+        "quote": "längstens jedoch für 35 Kalendertage im Jahr berechnet und beträgt einschließlich Umsatzsteuer je Person und Aufenthaltstag 1,90 Euro.",
+        "source": "satzung2027"
+      },
+      {
+        "text": "Ab 2027 kostet der Jahresgästebeitrag 66,50 € je Person.",
+        "quote": "Der Jahresgästebeitrag beträgt pro Person 66,50 Euro",
+        "source": "satzung2027"
+      },
+      {
+        "text": "Ab 2027 bleiben Kinder und Jugendliche bis zur Vollendung des 18. Lebensjahres vom Gästebeitrag befreit.",
+        "quote": "Kinder und Jugendliche bis zur Vollendung des 18. Lebensjahres.",
+        "source": "satzung2027"
+      },
+      {
+        "text": "Ab 2027 rechnen Vermieter mit 10 oder mehr Schlafgelegenheiten den Gästebeitrag monatlich ab, kleinere Vermieter quartalsweise.",
+        "quote": "Die Vermieter ab 10 Schlafgelegenheiten haben die entstandenen Gästebeiträge jeweils zum 10. Werktag des folgenden Kalendermonats gegenüber der Stadt Rheinsberg abzurechnen. Vermieter mit Unterkunftskapazität unter 10 Schlafgelegenheiten haben die Verpflichtung, die Gästebeiträge quartalsweise bei der Stadt Rheinsberg zu entrichten.",
+        "source": "satzung2027"
+      }
+    ],
+    "hostDuty": {
+      "text": "Wer Gäste beherbergt, rechnet den Kurbeitrag aus, zieht ihn vom Gast ein und führt ihn an die Stadt ab.",
+      "quote": "sind verpflichtet, den Kurbeitrag zu errechnen, ihn vom Gast einzuziehen und kostenfrei"
+    },
+    "deadline": {
+      "text": "Je nach Zahl der Betten führst du den Kurbeitrag halbjährlich (bis 2 Betten), vierteljährlich (bis 29 Betten) oder monatlich (mehr als 29 Betten) jeweils zum 3. Werktag ab.",
+      "quote": "a) bei Vermietung von nicht mehr als 2 Betten zu Beginn jeden Halbjahres (jeweils am 3. Werktag der Monate Juli und Januar) für das abgelaufene Halbjahr, b) bei Vermietung von nicht mehr als 29 Betten zu Beginn jeden Quartals (jeweils am 3. Werktag der Monate April, Juli, Oktober und Januar) für das abgelaufene Quartal, c) bei Vermietung von mehr als 29 Betten zu Beginn jeden Monats (jeweils am 3. Werktag des Folgemonats) an die Stadt abzuführen."
+    },
+    "reporting": {
+      "text": "Du führst ein Gästeverzeichnis, in das du alle aufgenommenen Gäste am Ankunftstag einträgst.",
+      "quote": "ein Gästeverzeichnis zu führen, in welches alle aufgenommenen Personen am Tage der Ankunft einzutragen sind."
+    },
+    "newRules": {
+      "from": "2027-01-01",
+      "text": "Der Kurbeitrag heißt Gästebeitrag. Der Satz bleibt bei 1,90 € je Person ab 18 Jahren, der Beitrag wird aber für höchstens 35 Kalendertage im Jahr berechnet. Die Ermäßigung um die Hälfte für Tagungsgäste und für Menschen mit einem Grad der Behinderung von 100 steht nicht mehr in der Satzung.",
+      "quote": "tritt zum 01.01.2027 in Kraft",
+      "source": "satzung2027"
+    }
+  },
+  "lodgingTax": null,
+  "registration": {
+    "required": false,
+    "source": "bnetza",
+    "asOf": "2026-10-26",
+    "quote": "Stand: 26.10.2026"
+  },
+  "checked": {
+    "on": "2026-11-27",
+    "by": "agent"
+  },
+  "url": "https://keyset.cloud/kurtaxe/rheinsberg/",
+  "calculation": {
+    "countsDepartureDay": false,
+    "maxDays": null,
+    "maxPerStay": null,
+    "childLimits": [
+      18
+    ],
+    "periods": [
+      {
+        "label": "Ganzjährig",
+        "ranges": [
+          [
+            "01-01",
+            "12-31"
+          ]
+        ],
+        "adult": 190,
+        "children": [
+          0
+        ]
+      }
+    ]
+  }
+}

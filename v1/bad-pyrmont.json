@@ -15,15 +15,24 @@
       "kind": "statute",
       "inForce": "2020-01-01",
       "sha256": "1d4dfb2d067a6916359758166405ee2fc5afb350194485ced16440590c453590",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-11-27",
       "changedOn": "2026-10-15"
+    },
+    "verordnung2027": {
+      "title": "Verordnung zur Änderung der Verordnung über den Kurbeitrag im Staatsbad Pyrmont vom 14. Juli 2026, Nds. GVBl. 2026 Nr. 62 vom 17. Juli 2026, in Kraft ab 01.01.2027",
+      "url": "https://www.verkuendung-niedersachsen.de/api/ndsgvbl/2026/62/0/nds-gvbl-2026-62.pdf",
+      "kind": "gazette",
+      "inForce": "2027-01-01",
+      "sha256": "87dde304ff418057dbe02af2aba5ba0156ed8d25c908f5c193fcf9f116c1dc03",
+      "verifiedOn": "2026-11-27",
+      "changedOn": "2026-11-27"
     },
     "bnetza": {
       "title": "Bundesnetzagentur, Gebiete mit Registrierungsverfahren für Kurzzeitvermietung",
       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/Kurzzeitvermietung/_func/Area-Liste-xls.html?nn=686258",
       "kind": "federal",
       "sha256": "7f933e999019720023f3efcb832586f684c8164ecfae17b86701bd527113307b",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-11-27",
       "changedOn": "2026-11-02"
     }
   },
@@ -124,6 +133,46 @@
       {
         "text": "Dem Gast gibst du nach Zahlung des tagesweisen Kurbeitrags eine Kurkarte.",
         "quote": "Wer einen nach Tagen berechneten Kurbeitrag gezahlt hat, erhält eine Kurkarte."
+      },
+      {
+        "text": "Ab 2027 zahlen Erwachsene 4,00 € je Tag, Menschen mit einem Grad der Behinderung von mindestens 50 zahlen 3,50 €.",
+        "quote": "vom 1. bis 42. Tag2) des Aufenthalts je Tag 4,00 3,50",
+        "source": "verordnung2027"
+      },
+      {
+        "text": "Ab 2027 kostet die Jahreskurkarte 168,00 €, für Menschen mit einem Grad der Behinderung von mindestens 50 147,00 €; die Beträge enthalten die Mehrwertsteuer.",
+        "quote": "bei einem Aufenthalt an mehr als 42 Tagen innerhalb eines Jahres für ein Jahr (Jahreskurkarte) 168,003) 147,003)",
+        "source": "verordnung2027"
+      },
+      {
+        "text": "Ab 2027 ist die Anlage mit den Beträgen neu gefasst; der niedrigere Satz für mitreisende Ehe- und Lebenspartner und volljährige Kinder (heute 2,50 €) kommt darin nicht mehr vor, jede Person ohne Wohnung vor Ort zahlt den vollen Satz.",
+        "quote": "Die Anlage (zu § 4 Abs. 1) erhält folgende Fassung",
+        "source": "verordnung2027"
+      },
+      {
+        "text": "Ab 2027 ist auch befreit, wer sich nur zur Berufsausübung im Erhebungsgebiet aufhält.",
+        "quote": "nach dem Wort „Berufsausbildung“ werden die Worte „oder zur Berufsausübung“ eingefügt",
+        "source": "verordnung2027"
+      },
+      {
+        "text": "Ab 2027 gehört auch eine Messe zu den Veranstaltungen, bei denen befreit ist, wer nur aus beruflichen Gründen teilnimmt.",
+        "quote": "nach dem Wort „Kongress“ ein Komma und die Worte „einer Messe“",
+        "source": "verordnung2027"
+      },
+      {
+        "text": "Ab 2027 entfällt die Befreiung für den Besuch einer gewerblichen Messe in Hannover oder im Einzugsbereich von Bad Pyrmont.",
+        "quote": "dd) Nummer 6 wird gestrichen.",
+        "source": "verordnung2027"
+      },
+      {
+        "text": "Ab 2027 ist befreit, wer von einer Person mit Hauptwohnung im Erhebungsgebiet vorübergehend ohne Entgelt als Besucherin oder Besucher in deren häusliche Gemeinschaft aufgenommen wird.",
+        "quote": "wer von einer Person, die im Erhebungsgebiet ihre Hauptwohnung hat und von dieser vorübergehend in deren häusliche Gemeinschaft als Besucherin oder Besucher ohne Zahlung eines Entgeltes aufgenommen wird, und",
+        "source": "verordnung2027"
+      },
+      {
+        "text": "Ab 2027 meldest du beitragspflichtige Gäste elektronisch über ein Kurbeitragserfassungssystem; auf Antrag kann die Kurverwaltung die Meldung in Papierform zulassen.",
+        "quote": "Die Meldung beitragspflichtiger Personen erfolgt elektronisch über ein Kurbeitragserfassungssystem. 2Auf Antrag kann die Kurverwaltung die Meldung in Papierform zulassen.",
+        "source": "verordnung2027"
       }
     ],
     "hostDuty": {
@@ -142,6 +191,12 @@
       "cents": 250,
       "text": "Mitreisende Ehe- und Lebenspartner und mitreisende volljährige Kinder neben einer Person mit dem vollen Satz zahlen 2,50 € je Tag.",
       "quote": "1.1.2 als mitreisende Ehepartnerin oder als mitreisender Ehepartner oder als mitreisende Lebenspartnerin oder als mitreisender Lebenspartner im Sinne des Lebenspartnerschaftsgesetzes oder als mit mindestens einem Elternteil reisendes volljähriges Kind neben einer Person, die den Beitrag nach Ziffer 1.1.1. zahlt, je Tag 2) 2,50 2,15"
+    },
+    "newRules": {
+      "from": "2027-01-01",
+      "text": "4,00 € statt 3,40 € je Tag und Person ab 18 Jahren (Menschen mit einem Grad der Behinderung von mindestens 50: 3,50 € statt 3,00 €), Jahreskurkarte 168,00 € statt 142,80 € (mit Grad der Behinderung ab 50: 147,00 € statt 126,00 €), und der niedrigere Satz für mitreisende Ehe- und Lebenspartner und volljährige Kinder entfällt.",
+      "quote": "Diese Verordnung tritt am 1. Januar 2027 in Kraft.",
+      "source": "verordnung2027"
     }
   },
   "lodgingTax": null,
@@ -152,7 +207,7 @@
     "quote": "Stand: 26.10.2026"
   },
   "checked": {
-    "on": "2026-10-15",
+    "on": "2026-11-27",
     "by": "agent"
   },
   "url": "https://keyset.cloud/kurtaxe/bad-pyrmont/",

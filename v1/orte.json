@@ -18094,15 +18094,24 @@
           "kind": "municipality",
           "inForce": "2023-07-01",
           "sha256": "25f26b0078f03b92faae83586ee532a954081fce0b30d86474b5bea14ab835bb",
-          "verifiedOn": "2026-11-23",
+          "verifiedOn": "2026-11-27",
           "changedOn": "2026-10-14"
+        },
+        "bote2027": {
+          "title": "Adam-Riese-Bote der Stadt Bad Staffelstein vom 19.11.2026: Änderung der Satzung für die Erhebung eines Kurbeitrages (KBS), in Kraft ab 01.01.2027",
+          "url": "https://www.bad-staffelstein.de/de-wAssets/docs/pdf/bad-kurier/2026-11-19_ar-bote.pdf",
+          "kind": "municipality",
+          "inForce": "2027-01-01",
+          "sha256": "1e47a27fd0f18500d1c6489ca63e979a238c5a6bddb9cd4114839940eb19231f",
+          "verifiedOn": "2026-11-27",
+          "changedOn": "2026-11-27"
         },
         "bnetza": {
           "title": "Bundesnetzagentur, Gebiete mit Registrierungsverfahren für Kurzzeitvermietung",
           "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/Kurzzeitvermietung/_func/Area-Liste-xls.html?nn=686258",
           "kind": "federal",
           "sha256": "7f933e999019720023f3efcb832586f684c8164ecfae17b86701bd527113307b",
-          "verifiedOn": "2026-11-23",
+          "verifiedOn": "2026-11-27",
           "changedOn": "2026-11-02"
         },
         "fvb": {
@@ -18112,7 +18121,7 @@
           "inForce": "1991-01-01",
           "changedOn": "2026-10-15",
           "sha256": "78a353ab17664f8020771364b2838d6565c5d3f17e5f575cf727adbd08024916",
-          "verifiedOn": "2026-11-23"
+          "verifiedOn": "2026-11-27"
         }
       },
       "levy": {
@@ -18140,7 +18149,12 @@
                 ],
                 "adult": {
                   "cents": 250,
-                  "quote": "Im Kurbezirk I beträgt der Beitrag pro Aufenthaltstag 1. für Personen ab dem vollendeten 18. Lebensjahr 2,50 €,"
+                  "quote": "Im Kurbezirk I beträgt der Beitrag pro Aufenthaltstag 1. für Personen ab dem vollendeten 18. Lebensjahr 2,50 €,",
+                  "next": {
+                    "cents": 300,
+                    "quote": "Im Kurbezirk I beträgt der Beitrag pro Aufenthaltstag 1. für Personen ab dem vollendeten 18. Lebensjahr 3,00 €,",
+                    "source": "bote2027"
+                  }
                 },
                 "children": [
                   {
@@ -18151,7 +18165,12 @@
                   {
                     "underAge": 18,
                     "cents": 175,
-                    "quote": "2. für Jugendliche ab dem vollendeten 14. Lebensjahr bis zum vollendeten 18. Lebensjahr 1,75 €."
+                    "quote": "2. für Jugendliche ab dem vollendeten 14. Lebensjahr bis zum vollendeten 18. Lebensjahr 1,75 €.",
+                    "next": {
+                      "cents": 250,
+                      "quote": "2. für Jugendliche ab dem vollendeten 14. Lebensjahr bis zum vollendeten 18. Lebensjahr 2,50 €.",
+                      "source": "bote2027"
+                    }
                   }
                 ]
               }
@@ -18174,7 +18193,12 @@
                 ],
                 "adult": {
                   "cents": 200,
-                  "quote": "Im Kurbezirk II beträgt der Beitrag pro Aufenthaltstag 1. für Personen ab dem vollendeten 18. Lebensjahr 2,00 €,"
+                  "quote": "Im Kurbezirk II beträgt der Beitrag pro Aufenthaltstag 1. für Personen ab dem vollendeten 18. Lebensjahr 2,00 €,",
+                  "next": {
+                    "cents": 250,
+                    "quote": "Im Kurbezirk II beträgt der Beitrag pro Aufenthaltstag 1. für Personen ab dem vollendeten 18. Lebensjahr 2,50 €,",
+                    "source": "bote2027"
+                  }
                 },
                 "children": [
                   {
@@ -18185,7 +18209,12 @@
                   {
                     "underAge": 18,
                     "cents": 150,
-                    "quote": "2. für Jugendliche ab dem vollendeten 14. Lebensjahr bis zum vollendeten 18. Lebensjahr 1,50 €."
+                    "quote": "2. für Jugendliche ab dem vollendeten 14. Lebensjahr bis zum vollendeten 18. Lebensjahr 1,50 €.",
+                    "next": {
+                      "cents": 200,
+                      "quote": "2. für Jugendliche ab dem vollendeten 14. Lebensjahr bis zum vollendeten 18. Lebensjahr 2,00 €.",
+                      "source": "bote2027"
+                    }
                   }
                 ]
               }
@@ -18212,7 +18241,13 @@
             "quote": "3. Unmittelbare Verwandte von Ortsansässigen (Eltern, Kinder, Großeltern, Enkel, Geschwister und deren Kinder, Schwiegereltern), die bei diesen zu Besuch weilen, ohne ein Entgelt dafür zu zahlen."
           }
         ],
-        "remarks": [],
+        "remarks": [
+          {
+            "text": "Ab 2027 wird der Kurbeitrag für höchstens 28 statt 21 Tage pro Jahr berechnet, auch über mehrere Aufenthalte im Kalenderjahr.",
+            "quote": "wird längstens für 28 Tage pro Jahr berechnet. Dies gilt auch für mehrere Aufenthalte im Kalenderjahr.",
+            "source": "bote2027"
+          }
+        ],
         "hostDuty": {
           "text": "Wer Gäste beherbergt, erhebt den Kurbeitrag beim Gast und haftet neben dem Gast gegenüber der Stadt für den Eingang.",
           "quote": "Die Inhaber der Beherbergungsbetriebe sind weiterhin verpflichtet, den Kurbeitrag von den Beitragspflichtigen einzuheben und haften neben den Beitragspflichtigen der Stadt gegenüber für den Eingang des Beitrages als Gesamtschuldner."
@@ -18225,6 +18260,12 @@
           "text": "Gemeldet wird elektronisch über das kostenlose Verfahren der Stadt; Betriebe mit weniger als 10 Betten dürfen stattdessen den besonderen Meldeschein nutzen.",
           "quote": "Soweit natürliche oder juristische Personen, die Kurbeitragspflichtige beherbergen oder ihnen Wohnraum überlassen, nicht den von der Stadt Bad Staffelstein kostenfrei zur Verfügung gestellten elektronischen Übermittlungsweg nutzen, kann die Übermittlung bei Betrieben mit weniger als 10 Betten auch schriftlich mittels besonderem Meldeschein (Abs. 4) erfolgen.",
           "source": "satzung"
+        },
+        "change": {
+          "from": "2027-01-01",
+          "text": "Ab dem 1. Januar 2027 steigt der Kurbeitrag auf 3,00 € für Erwachsene und 2,50 € für Jugendliche im Kurbezirk I sowie auf 2,50 € für Erwachsene und 2,00 € für Jugendliche im Kurbezirk II.",
+          "quote": "Diese Satzung tritt am 1.1.2027 in Kraft.",
+          "source": "bote2027"
         }
       },
       "lodgingTax": null,
@@ -18312,7 +18353,14 @@
             "children": [
               0,
               175
-            ]
+            ],
+            "next": {
+              "adult": 300,
+              "children": [
+                0,
+                250
+              ]
+            }
           }
         ],
         "zones": [
@@ -18331,7 +18379,14 @@
                 "children": [
                   0,
                   175
-                ]
+                ],
+                "next": {
+                  "adult": 300,
+                  "children": [
+                    0,
+                    250
+                  ]
+                }
               }
             ]
           },
@@ -18350,11 +18405,22 @@
                 "children": [
                   0,
                   150
-                ]
+                ],
+                "next": {
+                  "adult": 250,
+                  "children": [
+                    0,
+                    200
+                  ]
+                }
               }
             ]
           }
-        ]
+        ],
+        "change": {
+          "from": "2027-01-01",
+          "label": "ab 1. Januar 2027"
+        }
       }
     },
     {
@@ -31877,6 +31943,192 @@
       }
     },
     {
+      "slug": "rheinsberg",
+      "name": "Stadt Rheinsberg",
+      "short": "Rheinsberg",
+      "ags": "12068353",
+      "state": "Brandenburg",
+      "district": "Ostprignitz-Ruppin",
+      "sources": {
+        "satzung": {
+          "title": "Satzung über die Erhebung des Kurbeitrages in der Stadt Rheinsberg (Rheinsberger Kurbeitragssatzung) vom 25.11.2010, Lesefassung Stand 2026 (mit den Änderungen bis zur 7. Änderung vom 20.10.2025)",
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/3/7/0/1/0/LESEFASSUNG_Kurtaxe_Stand_2026.pdf",
+          "kind": "municipality",
+          "inForce": "2026-01-01",
+          "sha256": "cdeedd8529ae9ab10d93f183186e68cff6e5500f57b7b8794baddfc1c2b9103b",
+          "verifiedOn": "2026-11-27",
+          "changedOn": "2026-11-27"
+        },
+        "aenderung7": {
+          "title": "7. Änderung der Satzung über die Erhebung eines Kurbeitrages in der Stadt Rheinsberg (Rheinsberger Kurbeitragssatzung) vom 25.11.2010, ausgefertigt 29.10.2025, in Kraft ab 01.01.2026",
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/3/7/0/1/0/Kurbeitragssatzung_7._Aenderung.pdf",
+          "kind": "municipality",
+          "inForce": "2026-01-01",
+          "sha256": "1d45249af7df485965ea1f745f9b9823b9348af07089bdb26a0e00c028c1941a",
+          "verifiedOn": "2026-11-27",
+          "changedOn": "2026-11-27"
+        },
+        "satzung2027": {
+          "title": "Satzung der Stadt Rheinsberg über die Erhebung eines Gästebeitrages (Gästebeitragssatzung), Stadtverordnetenversammlung 11.05.2026, ausgefertigt 03.07.2026, in Kraft ab 01.01.2027",
+          "url": "https://daten.verwaltungsportal.de/dateien/legalframework/3/7/0/1/0/Gaestebeitragssatzung.pdf",
+          "kind": "municipality",
+          "inForce": "2027-01-01",
+          "sha256": "1163a41e8dd18237035fb9a8e4593a2d7522dda9806482ed0a3b4d4aa3b554ef",
+          "verifiedOn": "2026-11-27",
+          "changedOn": "2026-11-27"
+        },
+        "bnetza": {
+          "title": "Bundesnetzagentur, Gebiete mit Registrierungsverfahren für Kurzzeitvermietung",
+          "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/Kurzzeitvermietung/_func/Area-Liste-xls.html?nn=686258",
+          "kind": "federal",
+          "sha256": "7f933e999019720023f3efcb832586f684c8164ecfae17b86701bd527113307b",
+          "verifiedOn": "2026-11-27",
+          "changedOn": "2026-11-27"
+        }
+      },
+      "levy": {
+        "name": "Kurbeitrag",
+        "source": "satzung",
+        "counting": {
+          "countsDepartureDay": false,
+          "quote": "der Tag der Ankunft und der Tag der Abreise gelten für die Berechnung des Kurbeitrags als ein Tag."
+        },
+        "periods": [
+          {
+            "label": "Ganzjährig",
+            "ranges": [
+              {
+                "from": "01-01",
+                "to": "12-31"
+              }
+            ],
+            "adult": {
+              "cents": 190,
+              "quote": "Jede Person ab dem vollendeten 18. Lebensjahr zahlt im Erhebungsgebiet einen Kurbeitrag in Höhe von 1,90 Euro pro Tag",
+              "source": "aenderung7"
+            },
+            "children": [
+              {
+                "underAge": 18,
+                "cents": 0,
+                "quote": "Kinder und Jugendliche bis zum vollendeten 18. Lebensjahr"
+              }
+            ]
+          }
+        ],
+        "maxNights": null,
+        "exemptions": [
+          {
+            "text": "Gäste, die Einheimische unentgeltlich und ohne Kostenerstattung bei sich aufnehmen, zahlen nichts.",
+            "quote": "Gäste, die von Ortsansässigen unentgeltlich und ohne Kostenerstattung in die häusliche Gemeinschaft aufgenommen werden"
+          },
+          {
+            "text": "Wer sich zur Berufsausbildung oder Berufsausübung im Erhebungsgebiet aufhält, zahlt nichts.",
+            "quote": "Ortsfremde, die sich zur Berufsausbildung oder Berufsausübung im Erhebungsgebiet aufhalten"
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Die Hälfte des Satzes zahlen Gäste, die an Tagungen, Kongressen und Lehrgängen teilnehmen, wenn der Veranstalter die Veranstaltung spätestens 7 Werktage vorher bei der Stadt angezeigt hat.",
+            "quote": "Der in §5 Abs. 2 genannte Kurbeitragssatz ermäßigt sich um die Hälfte für a) Gäste, die an Tagungen, Kongressen und Lehrgängen im Erhebungsgebiet teilnehmen,"
+          },
+          {
+            "text": "Die Hälfte des Satzes zahlen auch schwerbehinderte Menschen mit einem Grad der Behinderung von 100 und eine Begleitperson mit Merkzeichen B im Ausweis.",
+            "quote": "b) schwerbehinderte Menschen mit einem Grad der Behinderung von 100, c) je eine Begleitperson einer der unter Buchstabe b) genannten Personen, sofern die Berechtigung der Mitnahme einer Begleitperson durch entsprechenden Eintrag im Behindertenausweis (Merkzeichen B) nachgewiesen ist."
+          },
+          {
+            "text": "Statt des Tagessatzes kann ein Gast den Jahreskurbeitrag von 66,50 € zahlen; er gilt für das ganze Jahr.",
+            "quote": "Der Beitragsschuldner kann anstelle des nach Tagen berechneten Kurbeitrags einen pauschalen Jahreskurbeitrag zahlen, der zum Aufenthalt während des ganzen Jahres berechtigt. Der Jahreskurbeitrag beträgt 66,50 Euro."
+          },
+          {
+            "text": "Beitragspflichtig sind auch Gäste, die in der Stadt außerhalb der drei anerkannten Erholungsorte Rheinsberg, Kleinzerlang und Flecken Zechlin zu Erholungszwecken übernachten.",
+            "quote": "Beitragspflichtig sind auch Personen, die in der Gemeinde außerhalb des nach § 1 Abs. 1 genannten Gebietes zu Erholungszwecken Unterkunft nehmen, ohne ihren Wohnsitz zu nehmen."
+          },
+          {
+            "text": "Der Gast zahlt den Kurbeitrag spätestens am Ankunftstag für den ganzen Aufenthalt bei dir.",
+            "quote": "Er ist spätestens am Tag der Ankunft für die gesamte Aufenthaltsdauer fällig und an den Quartiergeber zu zahlen."
+          },
+          {
+            "text": "Wer das elektronische Meldescheinsystem der Stadt nutzt, bekommt 1,5 % der eingezogenen und abgeführten Kurbeitragseinnahmen als Entschädigung.",
+            "quote": "erhalten eine Entschädigung in Höhe von 1,5 v. H. der durch sie eingezogenen und abgeführten Summe von Kurbeitragseinnahmen"
+          },
+          {
+            "text": "Ab 2027 heißt der Beitrag Gästebeitrag und wird einschließlich Umsatzsteuer für höchstens 35 Kalendertage im Jahr berechnet: 1,90 € je Person und Aufenthaltstag.",
+            "quote": "längstens jedoch für 35 Kalendertage im Jahr berechnet und beträgt einschließlich Umsatzsteuer je Person und Aufenthaltstag 1,90 Euro.",
+            "source": "satzung2027"
+          },
+          {
+            "text": "Ab 2027 kostet der Jahresgästebeitrag 66,50 € je Person.",
+            "quote": "Der Jahresgästebeitrag beträgt pro Person 66,50 Euro",
+            "source": "satzung2027"
+          },
+          {
+            "text": "Ab 2027 bleiben Kinder und Jugendliche bis zur Vollendung des 18. Lebensjahres vom Gästebeitrag befreit.",
+            "quote": "Kinder und Jugendliche bis zur Vollendung des 18. Lebensjahres.",
+            "source": "satzung2027"
+          },
+          {
+            "text": "Ab 2027 rechnen Vermieter mit 10 oder mehr Schlafgelegenheiten den Gästebeitrag monatlich ab, kleinere Vermieter quartalsweise.",
+            "quote": "Die Vermieter ab 10 Schlafgelegenheiten haben die entstandenen Gästebeiträge jeweils zum 10. Werktag des folgenden Kalendermonats gegenüber der Stadt Rheinsberg abzurechnen. Vermieter mit Unterkunftskapazität unter 10 Schlafgelegenheiten haben die Verpflichtung, die Gästebeiträge quartalsweise bei der Stadt Rheinsberg zu entrichten.",
+            "source": "satzung2027"
+          }
+        ],
+        "hostDuty": {
+          "text": "Wer Gäste beherbergt, rechnet den Kurbeitrag aus, zieht ihn vom Gast ein und führt ihn an die Stadt ab.",
+          "quote": "sind verpflichtet, den Kurbeitrag zu errechnen, ihn vom Gast einzuziehen und kostenfrei"
+        },
+        "deadline": {
+          "text": "Je nach Zahl der Betten führst du den Kurbeitrag halbjährlich (bis 2 Betten), vierteljährlich (bis 29 Betten) oder monatlich (mehr als 29 Betten) jeweils zum 3. Werktag ab.",
+          "quote": "a) bei Vermietung von nicht mehr als 2 Betten zu Beginn jeden Halbjahres (jeweils am 3. Werktag der Monate Juli und Januar) für das abgelaufene Halbjahr, b) bei Vermietung von nicht mehr als 29 Betten zu Beginn jeden Quartals (jeweils am 3. Werktag der Monate April, Juli, Oktober und Januar) für das abgelaufene Quartal, c) bei Vermietung von mehr als 29 Betten zu Beginn jeden Monats (jeweils am 3. Werktag des Folgemonats) an die Stadt abzuführen."
+        },
+        "reporting": {
+          "text": "Du führst ein Gästeverzeichnis, in das du alle aufgenommenen Gäste am Ankunftstag einträgst.",
+          "quote": "ein Gästeverzeichnis zu führen, in welches alle aufgenommenen Personen am Tage der Ankunft einzutragen sind."
+        },
+        "newRules": {
+          "from": "2027-01-01",
+          "text": "Der Kurbeitrag heißt Gästebeitrag. Der Satz bleibt bei 1,90 € je Person ab 18 Jahren, der Beitrag wird aber für höchstens 35 Kalendertage im Jahr berechnet. Die Ermäßigung um die Hälfte für Tagungsgäste und für Menschen mit einem Grad der Behinderung von 100 steht nicht mehr in der Satzung.",
+          "quote": "tritt zum 01.01.2027 in Kraft",
+          "source": "satzung2027"
+        }
+      },
+      "lodgingTax": null,
+      "registration": {
+        "required": false,
+        "source": "bnetza",
+        "asOf": "2026-10-26",
+        "quote": "Stand: 26.10.2026"
+      },
+      "checked": {
+        "on": "2026-11-27",
+        "by": "agent"
+      },
+      "url": "https://keyset.cloud/kurtaxe/rheinsberg/",
+      "calculation": {
+        "countsDepartureDay": false,
+        "maxDays": null,
+        "maxPerStay": null,
+        "childLimits": [
+          18
+        ],
+        "periods": [
+          {
+            "label": "Ganzjährig",
+            "ranges": [
+              [
+                "01-01",
+                "12-31"
+              ]
+            ],
+            "adult": 190,
+            "children": [
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
       "slug": "senftenberg",
       "name": "Stadt Senftenberg",
       "short": "Senftenberg",
@@ -33445,6 +33697,214 @@
         "percent": 2,
         "maxDays": null,
         "maxPerStay": null
+      }
+    },
+    {
+      "slug": "fulda",
+      "name": "Stadt Fulda",
+      "short": "Fulda",
+      "ags": "06631009",
+      "state": "Hessen",
+      "district": "Fulda",
+      "sources": {
+        "satzung": {
+          "title": "Satzung über die Erhebung eines Tourismusbeitrages im Gebiet der Stadt Fulda (Tourismusbeitragssatzung) vom 15.12.2023",
+          "url": "https://www.tourismus-fulda.de/d67/planen/tourist-info/tourismusbeitrag/fulda-satzung-ueber-die-erhebung-eines-tourismusbeitrages-v2.pdf",
+          "kind": "statute",
+          "inForce": "2024-04-01",
+          "sha256": "c34bac2b2c7f047ed2d58fb941bad1ad9f8b4a87818edea2b5ca03f8497cd212",
+          "verifiedOn": "2026-11-27",
+          "changedOn": "2026-11-27"
+        },
+        "satzung2027": {
+          "title": "Satzung über die Erhebung eines Tourismusbeitrages im Gebiet der Stadt Fulda (Tourismusbeitragssatzung), Stadtverordnetenversammlung 01.10.2026, ausgefertigt 01.10.2026, in Kraft ab 01.01.2027",
+          "url": "https://www.tourismus-fulda.de/d67/planen/tourist-info/tourismusbeitrag/2026_09_03_Satzung_%C3%BCber_die_Erhebung_eines_Tourismusbeitrages_Version_2027.pdf",
+          "kind": "statute",
+          "inForce": "2027-01-01",
+          "sha256": "5e4c076f2b733bed37e3c248d914c96185319bdfb0d172e892d1ca33a66473ce",
+          "verifiedOn": "2026-11-27",
+          "changedOn": "2026-11-27"
+        },
+        "seite": {
+          "title": "Stadt Fulda, Tourismus Fulda: Tourismusbeitrag der Stadt Fulda",
+          "url": "https://www.tourismus-fulda.de/planen/tourist-info/tourismusbeitrag",
+          "kind": "municipality",
+          "hashOf": "quotes",
+          "sha256": "43491ea962f2b30c8ca8d5361dea7b6c13ab2ccac113d1282bec751c89d6aac2",
+          "verifiedOn": "2026-11-27",
+          "changedOn": "2026-11-27"
+        },
+        "bgb": {
+          "title": "Bürgerliches Gesetzbuch, § 2 Eintritt der Volljährigkeit",
+          "url": "https://www.gesetze-im-internet.de/bgb/__2.html",
+          "kind": "federal",
+          "sha256": "73aca90eb3f35af63ebacd6942b0185096dcff0dfc420f143eb52f680ed24da7",
+          "verifiedOn": "2026-11-27",
+          "changedOn": "2026-11-27"
+        },
+        "bnetza": {
+          "title": "Bundesnetzagentur, Gebiete mit Registrierungsverfahren für Kurzzeitvermietung",
+          "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/Kurzzeitvermietung/_func/Area-Liste-xls.html?nn=686258",
+          "kind": "federal",
+          "sha256": "7f933e999019720023f3efcb832586f684c8164ecfae17b86701bd527113307b",
+          "verifiedOn": "2026-11-27",
+          "changedOn": "2026-11-27"
+        }
+      },
+      "levy": {
+        "name": "Tourismusbeitrag",
+        "source": "satzung",
+        "counting": {
+          "countsDepartureDay": false,
+          "quote": "Beide Tage gelten für die Berechnung des Tourismusbeitrages zusammen als ein Tag."
+        },
+        "periods": [
+          {
+            "label": "Ganzjährig",
+            "ranges": [
+              {
+                "from": "01-01",
+                "to": "12-31"
+              }
+            ],
+            "adult": {
+              "cents": 200,
+              "quote": "Die Stadt Fulda erhebt einen Tourismusbeitrag in Höhe von derzeit 2,00 Euro pro Person und Übernachtung",
+              "source": "seite",
+              "next": {
+                "cents": 300,
+                "quote": "Ab dem 1. Januar 2027 wird dieser Beitrag auf 3,00 Euro pro Person und Übernachtung angepasst.",
+                "source": "seite"
+              }
+            },
+            "children": [
+              {
+                "underAge": 18,
+                "cents": 0,
+                "quote": "Beitragspflichtig sind alle ortsfremden volljährigen Personen, die sich in der Gemeinde aufhalten",
+                "limit": {
+                  "quote": "Die Volljährigkeit tritt mit der Vollendung des 18. Lebensjahres ein.",
+                  "source": "bgb"
+                }
+              }
+            ]
+          }
+        ],
+        "maxNights": null,
+        "exemptions": [
+          {
+            "text": "Wer als Hausbesuch bei einer Person mit Haupt- oder Nebenwohnung in Fulda unentgeltlich aufgenommen wird, zahlt nichts; das gilt nicht mehr, sobald er Tourismuseinrichtungen oder Veranstaltungen nutzt.",
+            "quote": "Personen, die als Hausbesuch bei einer im Erhebungsgebiet mit Haupt- oder Nebenwohnung wohnenden Person unentgeltlich Aufnahme finden. Die Befreiung von der Beitragspflicht entfällt, sobald eine Inanspruchnahme von Tourismuseinrichtungen oder eine Teilnahme an Veranstaltungen gem. § 1 Abs. 2 erfolgt."
+          },
+          {
+            "text": "Stationär behandelte Patientinnen und Patienten und ihre Begleitpersonen zahlen nichts; sonstige Patientinnen und Patienten nur für die Zeit, in der sie die Tourismuseinrichtungen nicht nutzen können.",
+            "quote": "stationär behandelte Patientinnen und Patienten und deren Begleitpersonen, die sich zu diesem Zwecke in der Gemeinde aufhalten, sowie sonstige Patientinnen und Patienten für die Zeit, in der sie nicht in der Lage waren, die Tourismuseinrichtungen zu nutzen"
+          },
+          {
+            "text": "Studierende, Schülerinnen und Schüler und Auszubildende samt Betreuungspersonen zahlen nichts, wenn ihre Bildungs- oder Ausbildungseinrichtung den Aufenthalt zu Studien-, Schul- oder Ausbildungszwecken organisiert.",
+            "quote": "Studentinnen und Studenten, Schülerinnen und Schüler sowie Auszubildende samt deren Betreuungspersonen, sofern sie sich zu Studien-, Schul- oder Ausbildungszwecken in der Gemeinde aufhalten und dieser Aufenthalt durch ihre jeweilige Bildungs-, Ausbildungs- oder Fortbildungseinrichtung organisiert ist."
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Die Satzung nennt den Satz in Worten: zwei Euro je Aufenthaltstag und Person.",
+            "quote": "Der Tourismusbeitrag beträgt pro Aufenthaltstag und pro Person zwei Euro."
+          },
+          {
+            "text": "Ab 2027 nennt die Satzung den Satz in Worten: drei Euro je Aufenthaltstag und Person.",
+            "quote": "Der Tourismusbeitrag beträgt pro Aufenthaltstag und pro Person drei Euro.",
+            "source": "satzung2027"
+          },
+          {
+            "text": "Ortsfremd ist, wer in Fulda keinen Haupt- oder Nebenwohnsitz hat.",
+            "quote": "Ortsfremd im Sinne dieser Satzung ist, wer im Erhebungsgebiet keinen Haupt- oder Nebenwohnsitz hat."
+          },
+          {
+            "text": "Die Beitragsschuld entsteht am Ankunftstag und ist am Abreisetag fällig.",
+            "quote": "Die Beitragsschuld entsteht am Tag der Ankunft einer beitragspflichtigen Person im Erhebungsgebiet. Sie ist am Tag der Abreise fällig."
+          },
+          {
+            "text": "Du weist den Tourismusbeitrag in der Rechnung gesondert aus.",
+            "quote": "Der Tourismusbeitrag ist in der Beherbergungsrechnung gesondert auszuweisen."
+          },
+          {
+            "text": "Wer die Befreiung in Anspruch nehmen will, muss die Voraussetzungen darlegen; du dokumentierst den Befreiungsgrund und die Nachweise.",
+            "quote": "Für den Fall, dass die Befreiung nach § 5 in Anspruch genommen werden soll, hat sie zudem die Voraussetzungen nach § 5 darzulegen bzw. nachzuweisen. Die/der Meldepflichtige hat den Befreiungsgrund sowie die diesbezüglichen Nachweise zu dokumentieren."
+          },
+          {
+            "text": "Ab 2027 überlässt du Abstellflächen auf Raststätten oder öffentlichen Parkplätzen an Personen, die in ihren Fahrzeugen übernachten, ohne dass das als Beherbergung zählt.",
+            "quote": "Keine Beherbergung ist das Überlassen von Abstellflächen auf Raststätten oder öffentlichen Parkplätzen an Personen, die in ihren mitgebrachten Fahrzeugen übernachten.",
+            "source": "satzung2027"
+          },
+          {
+            "text": "Die Stadt Fulda führt eine Online-Abgabe; bei Quartalsende ohne beitragspflichtige Gäste gibst du eine Nullmeldung ab.",
+            "quote": "Wenn es innerhalb des Quartals keine beitragspflichtigen Beherbergungen gab, ist eine Nullmeldung zu machen.",
+            "source": "seite"
+          }
+        ],
+        "hostDuty": {
+          "text": "Wer Gäste gegen Entgelt beherbergt, meldet jeden ortsfremden Gast an, zieht den Tourismusbeitrag ein, führt ihn an die Stadt Fulda ab und haftet für rechtzeitigen und vollständigen Einzug.",
+          "quote": "haben den Tourismusbeitrag von den beitragspflichtigen Personen einzuziehen und an die Stadt Fulda abzuführen. Der Tourismusbeitrag ist in der Beherbergungsrechnung gesondert auszuweisen. Die Meldepflichtigen haften für die rechtzeitige Einziehung und vollständige Ablieferung des Tourismusbeitrages."
+        },
+        "deadline": {
+          "text": "Du gibst die Beitragserklärung bis zum 15. Tag nach jedem Quartal bei der Stadt Fulda ab und führst den Beitrag dabei ab.",
+          "quote": "bis zum 15. Tag nach Ablauf eines Kalendervierteljahres der Stadt Fulda zuzuleiten."
+        },
+        "reporting": {
+          "text": "Jeden ortsfremden Gast meldest du unverzüglich zum Tourismusbeitrag an.",
+          "quote": "ist verpflichtet, jeden Ortsfremden unverzüglich zur Entrichtung des Tourismusbeitrages anzumelden."
+        },
+        "change": {
+          "from": "2027-01-01",
+          "text": "Ab dem 1. Januar 2027 steigt der Tourismusbeitrag von 2,00 € auf 3,00 € je Person und Übernachtung.",
+          "quote": "Diese Satzung tritt am 1. Januar 2027 in Kraft.",
+          "source": "satzung2027"
+        }
+      },
+      "lodgingTax": null,
+      "registration": {
+        "required": false,
+        "source": "bnetza",
+        "asOf": "2026-10-26",
+        "quote": "Stand: 26.10.2026"
+      },
+      "checked": {
+        "on": "2026-11-27",
+        "by": "agent"
+      },
+      "url": "https://keyset.cloud/kurtaxe/fulda/",
+      "calculation": {
+        "countsDepartureDay": false,
+        "maxDays": null,
+        "maxPerStay": null,
+        "childLimits": [
+          18
+        ],
+        "periods": [
+          {
+            "label": "Ganzjährig",
+            "ranges": [
+              [
+                "01-01",
+                "12-31"
+              ]
+            ],
+            "adult": 200,
+            "children": [
+              0
+            ],
+            "next": {
+              "adult": 300,
+              "children": [
+                0
+              ]
+            }
+          }
+        ],
+        "change": {
+          "from": "2027-01-01",
+          "label": "ab 1. Januar 2027"
+        }
       }
     },
     {
@@ -50831,15 +51291,24 @@
           "kind": "statute",
           "inForce": "2020-01-01",
           "sha256": "1d4dfb2d067a6916359758166405ee2fc5afb350194485ced16440590c453590",
-          "verifiedOn": "2026-11-23",
+          "verifiedOn": "2026-11-27",
           "changedOn": "2026-10-15"
+        },
+        "verordnung2027": {
+          "title": "Verordnung zur Änderung der Verordnung über den Kurbeitrag im Staatsbad Pyrmont vom 14. Juli 2026, Nds. GVBl. 2026 Nr. 62 vom 17. Juli 2026, in Kraft ab 01.01.2027",
+          "url": "https://www.verkuendung-niedersachsen.de/api/ndsgvbl/2026/62/0/nds-gvbl-2026-62.pdf",
+          "kind": "gazette",
+          "inForce": "2027-01-01",
+          "sha256": "87dde304ff418057dbe02af2aba5ba0156ed8d25c908f5c193fcf9f116c1dc03",
+          "verifiedOn": "2026-11-27",
+          "changedOn": "2026-11-27"
         },
         "bnetza": {
           "title": "Bundesnetzagentur, Gebiete mit Registrierungsverfahren für Kurzzeitvermietung",
           "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/Kurzzeitvermietung/_func/Area-Liste-xls.html?nn=686258",
           "kind": "federal",
           "sha256": "7f933e999019720023f3efcb832586f684c8164ecfae17b86701bd527113307b",
-          "verifiedOn": "2026-11-23",
+          "verifiedOn": "2026-11-27",
           "changedOn": "2026-11-02"
         }
       },
@@ -50940,6 +51409,46 @@
           {
             "text": "Dem Gast gibst du nach Zahlung des tagesweisen Kurbeitrags eine Kurkarte.",
             "quote": "Wer einen nach Tagen berechneten Kurbeitrag gezahlt hat, erhält eine Kurkarte."
+          },
+          {
+            "text": "Ab 2027 zahlen Erwachsene 4,00 € je Tag, Menschen mit einem Grad der Behinderung von mindestens 50 zahlen 3,50 €.",
+            "quote": "vom 1. bis 42. Tag2) des Aufenthalts je Tag 4,00 3,50",
+            "source": "verordnung2027"
+          },
+          {
+            "text": "Ab 2027 kostet die Jahreskurkarte 168,00 €, für Menschen mit einem Grad der Behinderung von mindestens 50 147,00 €; die Beträge enthalten die Mehrwertsteuer.",
+            "quote": "bei einem Aufenthalt an mehr als 42 Tagen innerhalb eines Jahres für ein Jahr (Jahreskurkarte) 168,003) 147,003)",
+            "source": "verordnung2027"
+          },
+          {
+            "text": "Ab 2027 ist die Anlage mit den Beträgen neu gefasst; der niedrigere Satz für mitreisende Ehe- und Lebenspartner und volljährige Kinder (heute 2,50 €) kommt darin nicht mehr vor, jede Person ohne Wohnung vor Ort zahlt den vollen Satz.",
+            "quote": "Die Anlage (zu § 4 Abs. 1) erhält folgende Fassung",
+            "source": "verordnung2027"
+          },
+          {
+            "text": "Ab 2027 ist auch befreit, wer sich nur zur Berufsausübung im Erhebungsgebiet aufhält.",
+            "quote": "nach dem Wort „Berufsausbildung“ werden die Worte „oder zur Berufsausübung“ eingefügt",
+            "source": "verordnung2027"
+          },
+          {
+            "text": "Ab 2027 gehört auch eine Messe zu den Veranstaltungen, bei denen befreit ist, wer nur aus beruflichen Gründen teilnimmt.",
+            "quote": "nach dem Wort „Kongress“ ein Komma und die Worte „einer Messe“",
+            "source": "verordnung2027"
+          },
+          {
+            "text": "Ab 2027 entfällt die Befreiung für den Besuch einer gewerblichen Messe in Hannover oder im Einzugsbereich von Bad Pyrmont.",
+            "quote": "dd) Nummer 6 wird gestrichen.",
+            "source": "verordnung2027"
+          },
+          {
+            "text": "Ab 2027 ist befreit, wer von einer Person mit Hauptwohnung im Erhebungsgebiet vorübergehend ohne Entgelt als Besucherin oder Besucher in deren häusliche Gemeinschaft aufgenommen wird.",
+            "quote": "wer von einer Person, die im Erhebungsgebiet ihre Hauptwohnung hat und von dieser vorübergehend in deren häusliche Gemeinschaft als Besucherin oder Besucher ohne Zahlung eines Entgeltes aufgenommen wird, und",
+            "source": "verordnung2027"
+          },
+          {
+            "text": "Ab 2027 meldest du beitragspflichtige Gäste elektronisch über ein Kurbeitragserfassungssystem; auf Antrag kann die Kurverwaltung die Meldung in Papierform zulassen.",
+            "quote": "Die Meldung beitragspflichtiger Personen erfolgt elektronisch über ein Kurbeitragserfassungssystem. 2Auf Antrag kann die Kurverwaltung die Meldung in Papierform zulassen.",
+            "source": "verordnung2027"
           }
         ],
         "hostDuty": {
@@ -50958,6 +51467,12 @@
           "cents": 250,
           "text": "Mitreisende Ehe- und Lebenspartner und mitreisende volljährige Kinder neben einer Person mit dem vollen Satz zahlen 2,50 € je Tag.",
           "quote": "1.1.2 als mitreisende Ehepartnerin oder als mitreisender Ehepartner oder als mitreisende Lebenspartnerin oder als mitreisender Lebenspartner im Sinne des Lebenspartnerschaftsgesetzes oder als mit mindestens einem Elternteil reisendes volljähriges Kind neben einer Person, die den Beitrag nach Ziffer 1.1.1. zahlt, je Tag 2) 2,50 2,15"
+        },
+        "newRules": {
+          "from": "2027-01-01",
+          "text": "4,00 € statt 3,40 € je Tag und Person ab 18 Jahren (Menschen mit einem Grad der Behinderung von mindestens 50: 3,50 € statt 3,00 €), Jahreskurkarte 168,00 € statt 142,80 € (mit Grad der Behinderung ab 50: 147,00 € statt 126,00 €), und der niedrigere Satz für mitreisende Ehe- und Lebenspartner und volljährige Kinder entfällt.",
+          "quote": "Diese Verordnung tritt am 1. Januar 2027 in Kraft.",
+          "source": "verordnung2027"
         }
       },
       "lodgingTax": null,
@@ -50968,7 +51483,7 @@
         "quote": "Stand: 26.10.2026"
       },
       "checked": {
-        "on": "2026-10-15",
+        "on": "2026-11-27",
         "by": "agent"
       },
       "url": "https://keyset.cloud/kurtaxe/bad-pyrmont/",

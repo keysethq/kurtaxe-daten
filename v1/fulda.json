@@ -1,0 +1,211 @@
+{
+  "license": "https://creativecommons.org/licenses/by/4.0/deed.de",
+  "attribution": "Keyset, keyset.cloud/kurtaxe",
+  "version": 1,
+  "slug": "fulda",
+  "name": "Stadt Fulda",
+  "short": "Fulda",
+  "ags": "06631009",
+  "state": "Hessen",
+  "district": "Fulda",
+  "sources": {
+    "satzung": {
+      "title": "Satzung über die Erhebung eines Tourismusbeitrages im Gebiet der Stadt Fulda (Tourismusbeitragssatzung) vom 15.12.2023",
+      "url": "https://www.tourismus-fulda.de/d67/planen/tourist-info/tourismusbeitrag/fulda-satzung-ueber-die-erhebung-eines-tourismusbeitrages-v2.pdf",
+      "kind": "statute",
+      "inForce": "2024-04-01",
+      "sha256": "c34bac2b2c7f047ed2d58fb941bad1ad9f8b4a87818edea2b5ca03f8497cd212",
+      "verifiedOn": "2026-11-27",
+      "changedOn": "2026-11-27"
+    },
+    "satzung2027": {
+      "title": "Satzung über die Erhebung eines Tourismusbeitrages im Gebiet der Stadt Fulda (Tourismusbeitragssatzung), Stadtverordnetenversammlung 01.10.2026, ausgefertigt 01.10.2026, in Kraft ab 01.01.2027",
+      "url": "https://www.tourismus-fulda.de/d67/planen/tourist-info/tourismusbeitrag/2026_09_03_Satzung_%C3%BCber_die_Erhebung_eines_Tourismusbeitrages_Version_2027.pdf",
+      "kind": "statute",
+      "inForce": "2027-01-01",
+      "sha256": "5e4c076f2b733bed37e3c248d914c96185319bdfb0d172e892d1ca33a66473ce",
+      "verifiedOn": "2026-11-27",
+      "changedOn": "2026-11-27"
+    },
+    "seite": {
+      "title": "Stadt Fulda, Tourismus Fulda: Tourismusbeitrag der Stadt Fulda",
+      "url": "https://www.tourismus-fulda.de/planen/tourist-info/tourismusbeitrag",
+      "kind": "municipality",
+      "hashOf": "quotes",
+      "sha256": "43491ea962f2b30c8ca8d5361dea7b6c13ab2ccac113d1282bec751c89d6aac2",
+      "verifiedOn": "2026-11-27",
+      "changedOn": "2026-11-27"
+    },
+    "bgb": {
+      "title": "Bürgerliches Gesetzbuch, § 2 Eintritt der Volljährigkeit",
+      "url": "https://www.gesetze-im-internet.de/bgb/__2.html",
+      "kind": "federal",
+      "sha256": "73aca90eb3f35af63ebacd6942b0185096dcff0dfc420f143eb52f680ed24da7",
+      "verifiedOn": "2026-11-27",
+      "changedOn": "2026-11-27"
+    },
+    "bnetza": {
+      "title": "Bundesnetzagentur, Gebiete mit Registrierungsverfahren für Kurzzeitvermietung",
+      "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/Kurzzeitvermietung/_func/Area-Liste-xls.html?nn=686258",
+      "kind": "federal",
+      "sha256": "7f933e999019720023f3efcb832586f684c8164ecfae17b86701bd527113307b",
+      "verifiedOn": "2026-11-27",
+      "changedOn": "2026-11-27"
+    }
+  },
+  "levy": {
+    "name": "Tourismusbeitrag",
+    "source": "satzung",
+    "counting": {
+      "countsDepartureDay": false,
+      "quote": "Beide Tage gelten für die Berechnung des Tourismusbeitrages zusammen als ein Tag."
+    },
+    "periods": [
+      {
+        "label": "Ganzjährig",
+        "ranges": [
+          {
+            "from": "01-01",
+            "to": "12-31"
+          }
+        ],
+        "adult": {
+          "cents": 200,
+          "quote": "Die Stadt Fulda erhebt einen Tourismusbeitrag in Höhe von derzeit 2,00 Euro pro Person und Übernachtung",
+          "source": "seite",
+          "next": {
+            "cents": 300,
+            "quote": "Ab dem 1. Januar 2027 wird dieser Beitrag auf 3,00 Euro pro Person und Übernachtung angepasst.",
+            "source": "seite"
+          }
+        },
+        "children": [
+          {
+            "underAge": 18,
+            "cents": 0,
+            "quote": "Beitragspflichtig sind alle ortsfremden volljährigen Personen, die sich in der Gemeinde aufhalten",
+            "limit": {
+              "quote": "Die Volljährigkeit tritt mit der Vollendung des 18. Lebensjahres ein.",
+              "source": "bgb"
+            }
+          }
+        ]
+      }
+    ],
+    "maxNights": null,
+    "exemptions": [
+      {
+        "text": "Wer als Hausbesuch bei einer Person mit Haupt- oder Nebenwohnung in Fulda unentgeltlich aufgenommen wird, zahlt nichts; das gilt nicht mehr, sobald er Tourismuseinrichtungen oder Veranstaltungen nutzt.",
+        "quote": "Personen, die als Hausbesuch bei einer im Erhebungsgebiet mit Haupt- oder Nebenwohnung wohnenden Person unentgeltlich Aufnahme finden. Die Befreiung von der Beitragspflicht entfällt, sobald eine Inanspruchnahme von Tourismuseinrichtungen oder eine Teilnahme an Veranstaltungen gem. § 1 Abs. 2 erfolgt."
+      },
+      {
+        "text": "Stationär behandelte Patientinnen und Patienten und ihre Begleitpersonen zahlen nichts; sonstige Patientinnen und Patienten nur für die Zeit, in der sie die Tourismuseinrichtungen nicht nutzen können.",
+        "quote": "stationär behandelte Patientinnen und Patienten und deren Begleitpersonen, die sich zu diesem Zwecke in der Gemeinde aufhalten, sowie sonstige Patientinnen und Patienten für die Zeit, in der sie nicht in der Lage waren, die Tourismuseinrichtungen zu nutzen"
+      },
+      {
+        "text": "Studierende, Schülerinnen und Schüler und Auszubildende samt Betreuungspersonen zahlen nichts, wenn ihre Bildungs- oder Ausbildungseinrichtung den Aufenthalt zu Studien-, Schul- oder Ausbildungszwecken organisiert.",
+        "quote": "Studentinnen und Studenten, Schülerinnen und Schüler sowie Auszubildende samt deren Betreuungspersonen, sofern sie sich zu Studien-, Schul- oder Ausbildungszwecken in der Gemeinde aufhalten und dieser Aufenthalt durch ihre jeweilige Bildungs-, Ausbildungs- oder Fortbildungseinrichtung organisiert ist."
+      }
+    ],
+    "remarks": [
+      {
+        "text": "Die Satzung nennt den Satz in Worten: zwei Euro je Aufenthaltstag und Person.",
+        "quote": "Der Tourismusbeitrag beträgt pro Aufenthaltstag und pro Person zwei Euro."
+      },
+      {
+        "text": "Ab 2027 nennt die Satzung den Satz in Worten: drei Euro je Aufenthaltstag und Person.",
+        "quote": "Der Tourismusbeitrag beträgt pro Aufenthaltstag und pro Person drei Euro.",
+        "source": "satzung2027"
+      },
+      {
+        "text": "Ortsfremd ist, wer in Fulda keinen Haupt- oder Nebenwohnsitz hat.",
+        "quote": "Ortsfremd im Sinne dieser Satzung ist, wer im Erhebungsgebiet keinen Haupt- oder Nebenwohnsitz hat."
+      },
+      {
+        "text": "Die Beitragsschuld entsteht am Ankunftstag und ist am Abreisetag fällig.",
+        "quote": "Die Beitragsschuld entsteht am Tag der Ankunft einer beitragspflichtigen Person im Erhebungsgebiet. Sie ist am Tag der Abreise fällig."
+      },
+      {
+        "text": "Du weist den Tourismusbeitrag in der Rechnung gesondert aus.",
+        "quote": "Der Tourismusbeitrag ist in der Beherbergungsrechnung gesondert auszuweisen."
+      },
+      {
+        "text": "Wer die Befreiung in Anspruch nehmen will, muss die Voraussetzungen darlegen; du dokumentierst den Befreiungsgrund und die Nachweise.",
+        "quote": "Für den Fall, dass die Befreiung nach § 5 in Anspruch genommen werden soll, hat sie zudem die Voraussetzungen nach § 5 darzulegen bzw. nachzuweisen. Die/der Meldepflichtige hat den Befreiungsgrund sowie die diesbezüglichen Nachweise zu dokumentieren."
+      },
+      {
+        "text": "Ab 2027 überlässt du Abstellflächen auf Raststätten oder öffentlichen Parkplätzen an Personen, die in ihren Fahrzeugen übernachten, ohne dass das als Beherbergung zählt.",
+        "quote": "Keine Beherbergung ist das Überlassen von Abstellflächen auf Raststätten oder öffentlichen Parkplätzen an Personen, die in ihren mitgebrachten Fahrzeugen übernachten.",
+        "source": "satzung2027"
+      },
+      {
+        "text": "Die Stadt Fulda führt eine Online-Abgabe; bei Quartalsende ohne beitragspflichtige Gäste gibst du eine Nullmeldung ab.",
+        "quote": "Wenn es innerhalb des Quartals keine beitragspflichtigen Beherbergungen gab, ist eine Nullmeldung zu machen.",
+        "source": "seite"
+      }
+    ],
+    "hostDuty": {
+      "text": "Wer Gäste gegen Entgelt beherbergt, meldet jeden ortsfremden Gast an, zieht den Tourismusbeitrag ein, führt ihn an die Stadt Fulda ab und haftet für rechtzeitigen und vollständigen Einzug.",
+      "quote": "haben den Tourismusbeitrag von den beitragspflichtigen Personen einzuziehen und an die Stadt Fulda abzuführen. Der Tourismusbeitrag ist in der Beherbergungsrechnung gesondert auszuweisen. Die Meldepflichtigen haften für die rechtzeitige Einziehung und vollständige Ablieferung des Tourismusbeitrages."
+    },
+    "deadline": {
+      "text": "Du gibst die Beitragserklärung bis zum 15. Tag nach jedem Quartal bei der Stadt Fulda ab und führst den Beitrag dabei ab.",
+      "quote": "bis zum 15. Tag nach Ablauf eines Kalendervierteljahres der Stadt Fulda zuzuleiten."
+    },
+    "reporting": {
+      "text": "Jeden ortsfremden Gast meldest du unverzüglich zum Tourismusbeitrag an.",
+      "quote": "ist verpflichtet, jeden Ortsfremden unverzüglich zur Entrichtung des Tourismusbeitrages anzumelden."
+    },
+    "change": {
+      "from": "2027-01-01",
+      "text": "Ab dem 1. Januar 2027 steigt der Tourismusbeitrag von 2,00 € auf 3,00 € je Person und Übernachtung.",
+      "quote": "Diese Satzung tritt am 1. Januar 2027 in Kraft.",
+      "source": "satzung2027"
+    }
+  },
+  "lodgingTax": null,
+  "registration": {
+    "required": false,
+    "source": "bnetza",
+    "asOf": "2026-10-26",
+    "quote": "Stand: 26.10.2026"
+  },
+  "checked": {
+    "on": "2026-11-27",
+    "by": "agent"
+  },
+  "url": "https://keyset.cloud/kurtaxe/fulda/",
+  "calculation": {
+    "countsDepartureDay": false,
+    "maxDays": null,
+    "maxPerStay": null,
+    "childLimits": [
+      18
+    ],
+    "periods": [
+      {
+        "label": "Ganzjährig",
+        "ranges": [
+          [
+            "01-01",
+            "12-31"
+          ]
+        ],
+        "adult": 200,
+        "children": [
+          0
+        ],
+        "next": {
+          "adult": 300,
+          "children": [
+            0
+          ]
+        }
+      }
+    ],
+    "change": {
+      "from": "2027-01-01",
+      "label": "ab 1. Januar 2027"
+    }
+  }
+}
