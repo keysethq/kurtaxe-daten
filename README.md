@@ -1,6 +1,6 @@
 # Kurtaxe-Daten für Deutschland
 
-Kurtaxe, Kurbeitrag, Gästebeitrag und Übernachtungsteuer von mehr als 250 deutschen Orten als offene Daten, in JSON
+Kurtaxe, Kurbeitrag, Gästebeitrag und Übernachtungsteuer von mehr als 340 deutschen Orten als offene Daten, in JSON
 und CSV. Jede Zahl steht mit dem Wortlaut der Satzung, der Quelle, der SHA-256-Prüfsumme des Dokuments und dem Tag der
 Prüfung da. Dazu die Tourismusabgabe, die Vermieter selbst zahlen, und schon beschlossene neue Sätze.
 
@@ -64,6 +64,11 @@ Unter `v1/` kommen nur Felder dazu. Keins fällt weg oder ändert seine Bedeutun
 Jede Quelle hat ihre Adresse und die SHA-256-Prüfsumme des Dokuments, das gelesen wurde. Lade es, vergleiche die
 Prüfsumme und such das Zitat: Es steht wörtlich darin. Die Satzungen selbst sind amtliche Werke der Gemeinden.
 
+## Zitieren
+
+Feste Stände liegen bei Zenodo mit DOI: [10.5281/zenodo.24623765](https://doi.org/10.5281/zenodo.24623765) führt
+immer auf den neuesten Stand, jeder einzelne Stand hat zusätzlich seine eigene DOI.
+
 ## Fehler gefunden?
 
 Schreib an [info@verge-one.com](mailto:info@verge-one.com) oder mach ein Issue auf. Korrekturen landen zuerst auf
@@ -76,7 +81,7 @@ Gepflegt von [Keyset](https://keyset.cloud), Haßfurt.
 ## English
 
 Local tourist and spa taxes (Kurtaxe, Kurbeitrag, Gästebeitrag) and overnight stay taxes (Übernachtungsteuer) of more
-than 250 German municipalities, keyed by the official municipality code (AGS). Germany has no central source for these
+than 340 German municipalities, keyed by the official municipality code (AGS). Germany has no central source for these
 rates: every municipality sets them in its own statute. Each figure here carries the verbatim wording of that statute,
 the source URL, the SHA-256 checksum of the source document and the date it was checked. Also included: child age
 bands, caps, exemptions, rates already adopted for a later date and the levy landlords pay themselves.
@@ -90,5 +95,6 @@ bands, caps, exemptions, rates already adopted for a later date and the levy lan
 - **Calculator:** `v1/kurtaxe.js` exports `kurtaxe(calculation, stay)` and returns the tax for a stay in cents.
 - **Stability:** fields are only added under `v1/`; anything breaking would appear under `v2/`, with `v1/` kept for at
   least twelve months.
+- **Citation:** versioned snapshots on Zenodo, DOI [10.5281/zenodo.24623765](https://doi.org/10.5281/zenodo.24623765) (always the latest).
 - **License:** [CC BY 4.0](LICENSE). Attribute as „Keyset, keyset.cloud/kurtaxe“. Corrections:
   [info@verge-one.com](mailto:info@verge-one.com) or an issue.
