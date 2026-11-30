@@ -15,7 +15,7 @@
       "kind": "statute",
       "inForce": "2016-01-01",
       "sha256": "01c6c79f332a768c2c46f267f420349d9fb374609920621bb8ce57dddb5259c4",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-11-30",
       "changedOn": "2026-10-15"
     },
     "ortsrecht": {
@@ -24,7 +24,7 @@
       "kind": "municipality",
       "changedOn": "2026-11-23",
       "sha256": "5071ed3042cb381aeb6f1ee675222ca3f5430019e4d9f89d9610cf4c3e4afd82",
-      "verifiedOn": "2026-11-23"
+      "verifiedOn": "2026-11-30"
     },
     "bnetza": {
       "title": "Bundesnetzagentur, Gebiete mit Registrierungsverfahren für Kurzzeitvermietung",
@@ -32,7 +32,7 @@
       "kind": "federal",
       "changedOn": "2026-11-02",
       "sha256": "7f933e999019720023f3efcb832586f684c8164ecfae17b86701bd527113307b",
-      "verifiedOn": "2026-11-23"
+      "verifiedOn": "2026-11-30"
     }
   },
   "levy": null,

@@ -14,7 +14,7 @@
       "url": "https://www.amt-am-stettiner-haff.de/fileadmin/mediapool_amt_stettin/dokumente/pdf/buergerinfo/satzungen/moenkebude/Kurtaxe__Lesefassung.pdf",
       "kind": "municipality",
       "sha256": "7f10425edab4e0687138f36fa10903abd9805900d31e30ec2e640cea4740d5ea",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-11-30",
       "changedOn": "2026-10-15"
     },
     "aenderung2": {
@@ -23,7 +23,7 @@
       "kind": "statute",
       "inForce": "2017-03-14",
       "sha256": "39f7e951f8ade5e50aca9b215f015d5ba1b3879c358ccccc75f1f3819df5c923",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-11-30",
       "changedOn": "2026-10-15"
     },
     "aenderung3": {
@@ -32,7 +32,7 @@
       "kind": "statute",
       "inForce": "2025-01-01",
       "sha256": "d79ed19b16b833145f35886332eeee24109774c73b64c4d127f0a1b36e24d567",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-11-30",
       "changedOn": "2026-10-15"
     },
     "bnetza": {
@@ -41,7 +41,7 @@
       "kind": "federal",
       "changedOn": "2026-11-02",
       "sha256": "7f933e999019720023f3efcb832586f684c8164ecfae17b86701bd527113307b",
-      "verifiedOn": "2026-11-23"
+      "verifiedOn": "2026-11-30"
     },
     "auskunft": {
       "title": "Schriftliche Auskunft der Gemeinde Mönkebude",
@@ -50,7 +50,7 @@
       "text": "Für die Kurtaxe gilt die letzte Fassung, welche auf der Homepage des Amtes am Stettiner Haff veröffentlicht ist. Die Ermäßigung für Jugendliche gilt zurzeit ab dem 14. Geburtstag, davor ist die Person befreit. Die Formulierung in der Satzung muss entsprechend überprüft werden. Die Befreiung gilt zurzeit ab der 5. Person einer Familie. Auch hier werden wir die konkrete Formulierung überprüfen.",
       "changedOn": "2026-11-18",
       "sha256": "c321e1fbef152b9b70591c5b1c6a1a7a18fa111d3d18b58775c2a235529537d3",
-      "verifiedOn": "2026-11-23"
+      "verifiedOn": "2026-11-30"
     }
   },
   "levy": {

@@ -15,7 +15,7 @@
       "kind": "statute",
       "inForce": "2023-01-01",
       "sha256": "17da01511580818697c5709cbf18b33363fbd3e6e01a482e581996e5d17aa6a2",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-11-30",
       "changedOn": "2026-10-15"
     },
     "nachtrag1": {
@@ -23,7 +23,7 @@
       "url": "https://daten2.verwaltungsportal.de/dateien/seitengenerator/b08bffba61dcd229784a37a9b213c93b280564/1._Nachtrag_Satzung.pdf",
       "kind": "statute",
       "sha256": "896314febf3228e098f189ba6efc5494d5dc2a3363777a3322457c96957522a8",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-11-30",
       "changedOn": "2026-11-23"
     },
     "bnetza": {
@@ -31,7 +31,7 @@
       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/Kurzzeitvermietung/_func/Area-Liste-xls.html?nn=686258",
       "kind": "federal",
       "sha256": "7f933e999019720023f3efcb832586f684c8164ecfae17b86701bd527113307b",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-11-30",
       "changedOn": "2026-11-02"
     }
   },

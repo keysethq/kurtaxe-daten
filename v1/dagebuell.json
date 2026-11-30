@@ -16,15 +16,15 @@
       "inForce": "2021-12-28",
       "changedOn": "2026-10-15",
       "sha256": "d633e1df0a7e5f6b51c445541699c1a5a427416b36bf90567bf7752adad02666",
-      "verifiedOn": "2026-11-23"
+      "verifiedOn": "2026-11-30"
     },
     "ortsrecht": {
       "title": "Amt Südtondern, Gemeinde Dagebüll: Satzungen der Gemeinde Dagebüll",
       "url": "https://www.amt-suedtondern.de/Unsere-Gemeinden/Dageb%C3%BCll/",
       "kind": "municipality",
-      "changedOn": "2026-11-23",
-      "sha256": "b356eb93b149e191149acf34ea36498b9b53834f274418fc2519ac85d337329c",
-      "verifiedOn": "2026-11-23"
+      "changedOn": "2026-11-30",
+      "sha256": "0bdc111c6357adf7cd8b6abe8972207313de631dec06ededa6ab5a1667b78328",
+      "verifiedOn": "2026-11-30"
     },
     "bnetza": {
       "title": "Bundesnetzagentur, Gebiete mit Registrierungsverfahren für Kurzzeitvermietung",
@@ -32,7 +32,7 @@
       "kind": "federal",
       "changedOn": "2026-11-02",
       "sha256": "7f933e999019720023f3efcb832586f684c8164ecfae17b86701bd527113307b",
-      "verifiedOn": "2026-11-23"
+      "verifiedOn": "2026-11-30"
     },
     "badedeich": {
       "title": "Gemeinde Dagebüll, Benutzungsordnung für den Badedeich Dagebüll (Lesefassung, 1. Änderung)",
@@ -40,7 +40,7 @@
       "kind": "municipality",
       "changedOn": "2026-10-15",
       "sha256": "7278080b8e255bc6575c6001f35f9086c5582ba5db6541012f7bc1ba69a25ccf",
-      "verifiedOn": "2026-11-23"
+      "verifiedOn": "2026-11-30"
     }
   },
   "levy": null,

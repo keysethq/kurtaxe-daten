@@ -14,9 +14,9 @@
       "url": "https://www.schleswig.de/verwaltung-politik/satzungen-ortsrecht-ksh-recht/details/pdf/satzung-ueber-die-erhebung-einer-steuer-auf-uebernachtungen-in-beherbergungsbetrieben-uebernachtungs-297635245/tt_content%7C1462/locallaw.pdf?cHash=b267b7103f432df7e4b4dc074484d5b0",
       "kind": "municipality",
       "inForce": "2026-04-01",
-      "sha256": "4172bdd843dca583648664d00a5b50ad86d104b6e21de75b6a204124ec3b69d3",
-      "verifiedOn": "2026-11-23",
-      "changedOn": "2026-10-26",
+      "sha256": "fd554eab0b47c467628e97fd90c14ae6e4da4af0b64b5294bde359b25a92823c",
+      "verifiedOn": "2026-11-30",
+      "changedOn": "2026-11-30",
       "hashOf": "text"
     },
     "bnetza": {
@@ -25,7 +25,7 @@
       "kind": "federal",
       "changedOn": "2026-11-02",
       "sha256": "7f933e999019720023f3efcb832586f684c8164ecfae17b86701bd527113307b",
-      "verifiedOn": "2026-11-23"
+      "verifiedOn": "2026-11-30"
     }
   },
   "levy": null,

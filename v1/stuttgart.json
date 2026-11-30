@@ -15,7 +15,7 @@
       "kind": "municipality",
       "inForce": "2026-03-20",
       "sha256": "17fc0b63483a5be9d2b7e41e0e01ed67f670e274c56838d808bfa6fcbb0f74e5",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-11-30",
       "changedOn": "2026-03-20"
     },
     "seite": {
@@ -24,7 +24,7 @@
       "kind": "municipality",
       "inForce": "2026-10-08",
       "sha256": "3e973a7507f165230cc64d2a9ead5bf20be7dfc712f44d36c032bec63abddf01",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-11-30",
       "hashOf": "text",
       "changedOn": "2026-11-23"
     },
@@ -34,7 +34,7 @@
       "kind": "federal",
       "changedOn": "2026-11-02",
       "sha256": "7f933e999019720023f3efcb832586f684c8164ecfae17b86701bd527113307b",
-      "verifiedOn": "2026-11-23"
+      "verifiedOn": "2026-11-30"
     }
   },
   "levy": null,

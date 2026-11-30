@@ -15,16 +15,16 @@
       "kind": "statute",
       "inForce": "2022-01-01",
       "sha256": "f99c40390b40a4f0665ebb1d663440eca00accfb4af62673f793ca73dda33617",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-11-30",
       "changedOn": "2026-10-15"
     },
     "ortsrechtAmt": {
       "title": "Amt Langballig, Ortsrecht des Amtes Langballig",
       "url": "https://www.amt-langballig.de/buergerservice-und-politik/ihre-digitale-amtsverwaltung/ortsrecht/Stichwort/amt-langballig",
       "kind": "municipality",
-      "changedOn": "2026-11-23",
-      "sha256": "35db71c9fe25f8b832e2acadf50d01f4618e2fdd277f7d5c332916529da32c13",
-      "verifiedOn": "2026-11-23"
+      "changedOn": "2026-11-30",
+      "sha256": "7b8a2027ad3a6712a6b5a8a3824642b376732a695ad5693ccc7f9d5219ce98b3",
+      "verifiedOn": "2026-11-30"
     },
     "bnetza": {
       "title": "Bundesnetzagentur, Gebiete mit Registrierungsverfahren für Kurzzeitvermietung",
@@ -32,7 +32,7 @@
       "kind": "federal",
       "changedOn": "2026-11-02",
       "sha256": "7f933e999019720023f3efcb832586f684c8164ecfae17b86701bd527113307b",
-      "verifiedOn": "2026-11-23"
+      "verifiedOn": "2026-11-30"
     }
   },
   "levy": null,
