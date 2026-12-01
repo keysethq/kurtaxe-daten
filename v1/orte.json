@@ -5188,6 +5188,623 @@
       }
     },
     {
+      "slug": "glottertal",
+      "name": "Glottertal",
+      "short": "Glottertal",
+      "ags": "08315041",
+      "state": "Baden-Württemberg",
+      "district": "Breisgau-Hochschwarzwald",
+      "sources": {
+        "satzung": {
+          "title": "Satzung über die Erhebung einer Kurtaxe (Kurtaxesatzung) der Gemeinde Glottertal, Gemeinderatsbeschluss vom 28.10.2021",
+          "url": "https://www.gemeinde-glottertal.de/eip/eip_media.php?f=Satzung+uber+die+Erhebung+einer+Kurtaxe.11.21.pdf&m=422&i=29&fl=53286068&d=63a",
+          "kind": "statute",
+          "inForce": "2022-01-01",
+          "sha256": "0ffe00ca269e38bff12d2b9bb1699fba26f7bc3c1548c7cf14447b0ee7fcc620",
+          "verifiedOn": "2026-12-01",
+          "changedOn": "2026-12-01",
+          "ocr": [
+            {
+              "where": "counting",
+              "page": 2,
+              "reading": "Der Tag der Ankunft und der Tag der Abreise werden zusammen als ein Aufenthaltstag gerechnet."
+            },
+            {
+              "where": "periods[0].children[0]",
+              "page": 2,
+              "reading": "Kinder bis zum vollendeten 16. Lebensjahr."
+            },
+            {
+              "where": "oneNight",
+              "page": 2,
+              "reading": "Ortsfremde Personen, die sich in der Gemeinde nicht länger als 2 Tage aufhalten (Passanten mit einer Übernachtung)."
+            },
+            {
+              "where": "reduced[0]",
+              "page": 2,
+              "reading": "Schwerbehinderte Personen mit einem Grad der Behinderung von 50-90 um 50 %."
+            },
+            {
+              "where": "reduced[1]",
+              "page": 2,
+              "reading": "Die Begleitperson eines Behinderten mit einem GdB von 50-90, der laut amtlichen Ausweis auf ständige Begleitung angewiesen ist, um 50 %.",
+              "digitsUnread": true
+            },
+            {
+              "where": "exemptions[0]",
+              "page": 2,
+              "reading": "Ortsfremde Personen, die sich in der Gemeinde nicht länger als 2 Tage aufhalten (Passanten mit einer Übernachtung)."
+            },
+            {
+              "where": "exemptions[1]",
+              "page": 2,
+              "reading": "Schwerbehinderte Personen mit einem Grad der Behinderung von 100 sowie kranke und schwerbehinderte Personen, solange sie nicht in der Lage sind, Kureinrichtungen und Veranstaltungen zu besuchen."
+            },
+            {
+              "where": "exemptions[2]",
+              "page": 2,
+              "reading": "Die Begleitperson eines Behinderten mit einem GdB von 100, der laut amtlichem Ausweis auf ständige Begleitung angewiesen ist.",
+              "digitsUnread": true
+            },
+            {
+              "where": "exemptions[3]",
+              "page": 2,
+              "reading": "Familienbesuche von Einwohnern, die in deren Haushalt unentgeltlich aufgenommen werden und keine Kureinrichtungen in Anspruch nehmen bzw. Veranstaltungen besuchen."
+            },
+            {
+              "where": "exemptions[4]",
+              "page": 2,
+              "reading": "Teilnehmer von Schullandheimaufenthalten."
+            },
+            {
+              "where": "exemptions[5]",
+              "page": 2,
+              "reading": "Ortsfremde Personen, die sich aus beruflichen Gründen in der Gemeinde aufhalten (z.B. Monteure)."
+            },
+            {
+              "where": "exemptions[6]",
+              "page": 1,
+              "reading": "Die Kurtaxe wird nicht von Personen in Akutkrankenhäusern, sowie von ortsfremden Personen und von Einwohnern erhoben, die in der Gemeinde Glottertal arbeiten oder Ausbildung stehen."
+            },
+            {
+              "where": "remarks[0]",
+              "page": 2,
+              "reading": "Auf Antrag werden Personen, die sich aus beruflichen Gründen zur Teilnahme an Tagungen oder sonstigen Veranstaltungen in der Gemeinde aufhalten, für die Dauer der ersten drei Tage des Aufenthaltes von der Kurtaxe befreit. Dies gilt nicht für mitreisende Personen."
+            },
+            {
+              "where": "remarks[1]",
+              "page": 2,
+              "reading": "Schwerbehinderte Personen mit einem Grad der Behinderung von 50-90 um 50 %."
+            },
+            {
+              "where": "remarks[2]",
+              "page": 2,
+              "reading": "Die Begleitperson eines Behinderten mit einem GdB von 50-90, der laut amtlichen Ausweis auf ständige Begleitung angewiesen ist, um 50 %.",
+              "digitsUnread": true
+            },
+            {
+              "where": "remarks[3]",
+              "page": 2,
+              "reading": "Personen, deren Einkünfte den doppelten Regelsatz nach dem Bundessozialhilfegesetz nicht überschreiten, um 15 %."
+            },
+            {
+              "where": "remarks[4]",
+              "page": 2,
+              "reading": "Personen, die über Träger der öffentlichen Sozial- und Jugendhilfe, der Sozialversicherung und der Kriegsopferfürsorge sich einem Heilverfahren unterziehen, um 15 %."
+            },
+            {
+              "where": "remarks[5]",
+              "page": 2,
+              "reading": "Die Kurtaxe wird auf Antrag ermäßigt für:"
+            },
+            {
+              "where": "remarks[6]",
+              "page": 2,
+              "reading": "Die Ermäßigungen nach Nr. 1 - 4 werden nicht nebeneinander gewährt."
+            },
+            {
+              "where": "remarks[7]",
+              "page": 2,
+              "reading": "Für die Berechnung dieser Frist gilt $ 3 Abs. 3 entsprechend."
+            },
+            {
+              "where": "remarks[9]",
+              "page": 3,
+              "reading": "Der Gastgeber ist verpflichtet, dem Gast eine KONUS-Gästekarte auszuhändigen. (2) Die KONUS-Gästekarte berechtigt für die Dauer ihrer Gültigkeit zum Besuch und zur Benutzung der Einrichtungen und Veranstaltungen, die die Gemeinde für Kur- und Erholungszwecke bereitstellt bzw. durchführt sowie zur Nutzung des Systems KONUS (Kostenlose Nutzung von Bus und Bahn im Schwarzwald) nach den Bedingungen der Schwarzwald Tourismus GmbH."
+            },
+            {
+              "where": "remarks[10]",
+              "page": 4,
+              "reading": "Für die Meldung ist das von der Gemeinde unentgeltlich bereitgestellte elektronische Meldeverfahren zu verwenden."
+            },
+            {
+              "where": "hostDuty",
+              "page": 4,
+              "reading": "Die nach $ 7 Abs. 1 und 2 Meldepflichtigen haben die Kurtaxe von den kurtaxepflichtigen Personen einzuziehen und an die Gemeinde abzuführen. Sie haften der Gemeinde gegenüber für den vollständigen und richtigen Einzug der Kurtaxe."
+            },
+            {
+              "where": "deadline",
+              "page": 4,
+              "reading": "Die im Laufe eines Kalendermonats fällig gewordenen Beträge an Kurtaxe sind jeweils nach der im Bescheid angegebenen Fälligkeit zu entrichten."
+            },
+            {
+              "where": "reporting",
+              "page": 3,
+              "reading": "innerhalb von zwei Tagen nach Ankunft bzw. Abreise an- bzw. abzumelden."
+            }
+          ]
+        },
+        "aenderung2024": {
+          "title": "Satzung zur Änderung der Satzung über die Erhebung einer Kurtaxe (Kurtaxesatzung) der Gemeinde Glottertal, Gemeinderatsbeschluss vom 16.05.2024",
+          "url": "https://www.gemeinde-glottertal.de/eip/eip_media.php?f=Satzung+zur+Anderung+der+Kurtaxesatzung.5.24.pdf&m=422&i=30&fl=53286068&d=138",
+          "kind": "statute",
+          "inForce": "2025-01-01",
+          "sha256": "f890b389feebdf8c416f812abd5d75c714bed1e4c7e6886653da79cfdad2963b",
+          "verifiedOn": "2026-12-01",
+          "changedOn": "2026-10-15",
+          "ocr": [
+            {
+              "where": "periods[0].adult",
+              "page": 1,
+              "reading": "Die Kurtaxe beträgt je Person und Aufenthaltstag 2,10 €."
+            }
+          ]
+        },
+        "aenderung2026": {
+          "title": "Satzung zur Änderung der Satzung über die Erhebung einer Kurtaxe (Kurtaxesatzung) der Gemeinde Glottertal, Gemeinderatsbeschluss vom 27.11.2025",
+          "url": "https://www.gemeinde-glottertal.de/eip/eip_media.php?f=Satzung+zur+Anderung+der+Kurtaxesatzung.1.26.pdf&m=422&i=31&fl=53286068&d=26c",
+          "kind": "statute",
+          "inForce": "2026-01-01",
+          "sha256": "a6b0b393d0bec091525e17f3691446ed6a546e8a6c211bc22bb1636048413dca",
+          "verifiedOn": "2026-12-01",
+          "changedOn": "2026-10-15",
+          "ocr": [
+            {
+              "where": "remarks[8]",
+              "page": 1,
+              "reading": "Kurtaxepflichtig sind darüber hinaus ortsfremde Personen, die sich aus beruflichen Gründen zur Teilnahme an Tagungen oder sonstigen Veranstaltungen in der Gemeinde Glottertal aufhalten."
+            }
+          ]
+        },
+        "satzung2027": {
+          "title": "Satzung über die Erhebung einer Kurtaxe (Kurtaxesatzung) der Gemeinde Glottertal, Neufassung, Gemeinderatsbeschluss und Ausfertigung vom 15.10.2026, in Kraft ab 01.01.2027",
+          "url": "https://www.gemeinde-glottertal.de/eip/eip_media.php?f=020.09+-+Satzungen+-+Satzung+uber+die+Erhebung+einer+Kurtaxe+%28Kurtaxesatzung%29+ab+01.01.2027+-+10.11..pdf&m=422&i=28&fl=53286068&d=7b9",
+          "kind": "statute",
+          "inForce": "2027-01-01",
+          "sha256": "d0eb3f4b05dbae1e786f42ddb7a53d688f14bb66532474ed1df73ed40207d992",
+          "verifiedOn": "2026-12-01",
+          "changedOn": "2026-12-01",
+          "ocr": [
+            {
+              "where": "newRules",
+              "page": 5,
+              "reading": "Diese Satzung tritt am 01.01.2027 in Kraft. Gleichzeitig treten die Kurtaxesatzung vom 28.10.2021 sowie die Satzungen zur Änderung der Kurtaxesatzung vom 16.05.2024 und 27.11.2025 außer Kraft."
+            },
+            {
+              "where": "remarks[11]",
+              "page": 1,
+              "reading": "Die Kurtaxe beträgt ganzjährig je Person und Aufenthaltstag 2,8037 € (netto) bzw. 3,0000 € (brutto, einschließlich 7 % Umsatzsteuer)."
+            },
+            {
+              "where": "remarks[12]",
+              "page": 2,
+              "reading": "Ortsfremde Personen, die nicht übernachten (Tagesgäste)."
+            },
+            {
+              "where": "remarks[13]",
+              "page": 2,
+              "reading": "Personen, die über Träger der öffentlichen Sozial- und Jugendhilfe, der Sozialversicherung und der Kriegsopferfürsorge sich einem Heilverfahren unterziehen, um 33,33 %."
+            },
+            {
+              "where": "remarks[14]",
+              "page": 2,
+              "reading": "Die Ermäßigungen nach Nr. 1 - 3 werden nicht nebeneinander gewährt."
+            },
+            {
+              "where": "remarks[15]",
+              "page": 2,
+              "reading": "Die Gästemeldungen gemäß & 7 Abs. 6 mit den dazugehörigen Nachweisen gelten als Antragstellung für Befreiungen und Ermäßigungen."
+            },
+            {
+              "where": "remarks[16]",
+              "page": 2,
+              "reading": "Der Gastgeber ist verpflichtet, dem Gast die KONUS-Gästekarte am Anreisetag auszuhändigen"
+            },
+            {
+              "where": "remarks[17]",
+              "page": 4,
+              "reading": "nach der in der Zahlungsaufforderung der Gemeinde angegebenen Fälligkeit zu entrichten."
+            }
+          ]
+        },
+        "mitteilungsblatt2026kw45": {
+          "title": "Mitteilungsblatt der Gemeinde Glottertal, Woche 45 vom 05.11.2026: Öffentliche Bekanntmachungen der Kurtaxesatzung und der Fremdenverkehrsbeitragssatzung vom 15.10.2026 (Aushang an der Verkündungstafel des Rathauses 06.11. bis 13.11.2026)",
+          "url": "https://www.gemeinde-glottertal.de/de/amtsblatt/?file=449&id=450",
+          "kind": "gazette",
+          "sha256": "07c6cd3bfef10b2b4871b8ff6b59ae5a04d3faae4c32170457ff7bd4e55a2d32",
+          "verifiedOn": "2026-12-01",
+          "changedOn": "2026-12-01"
+        },
+        "bnetza": {
+          "title": "Bundesnetzagentur, Gebiete mit Registrierungsverfahren für Kurzzeitvermietung",
+          "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/Kurzzeitvermietung/_func/Area-Liste-xls.html?nn=686258",
+          "kind": "federal",
+          "sha256": "7f933e999019720023f3efcb832586f684c8164ecfae17b86701bd527113307b",
+          "verifiedOn": "2026-12-01",
+          "changedOn": "2026-11-02"
+        },
+        "fvb": {
+          "title": "Satzung der Gemeinde Glottertal über die Erhebung eines Beitrages zur Förderung des Fremdenverkehrs (Fremdenverkehrsbeitragssatzung), Beschluss vom 08.07.1999",
+          "url": "https://www.gemeinde-glottertal.de/eip/eip_media.php?f=Satzung_Fremdenverkehrbeitrag.6.01.pdf&m=422&i=17&fl=53286068&d=f90",
+          "kind": "statute",
+          "inForce": "1999-01-01",
+          "sha256": "17fd79ef0258677eb654a8e1637a80d2fd3733ec341825b92cdcc96c0a1969e9",
+          "verifiedOn": "2026-12-01",
+          "changedOn": "2026-10-15"
+        },
+        "fvbAe": {
+          "title": "Satzung zur Änderung der Fremdenverkehrsbeitragssatzung der Gemeinde Glottertal, Beschluss vom 15.12.2005",
+          "url": "https://www.gemeinde-glottertal.de/eip/eip_media.php?f=Satzung_Anderung_Fremdenverkehrsbeitragssatzung.12.05.pdf&m=422&i=18&fl=53286068&d=576",
+          "kind": "statute",
+          "inForce": "2006-01-01",
+          "sha256": "4b91513b753e182b9c9c3488f691a9e015a22fb06f850debcb8d4a4ea9122b17",
+          "verifiedOn": "2026-12-01",
+          "changedOn": "2026-10-15"
+        },
+        "fvb2027": {
+          "title": "Satzung über die Erhebung eines Beitrages zur Förderung des Fremdenverkehrs (Fremdenverkehrsbeitragssatzung) der Gemeinde Glottertal, Neufassung, Gemeinderatsbeschluss und Ausfertigung vom 15.10.2026, in Kraft ab 01.01.2027",
+          "url": "https://www.gemeinde-glottertal.de/eip/eip_media.php?f=020.09+-+Satzungen+-+Satzung+uber+die+Erhebung+eines+Beitrages+zur+Forderung+des+Fremdenverkehrs+%28Fr.pdf&m=422&i=16&fl=53286068&d=d90",
+          "kind": "statute",
+          "inForce": "2027-01-01",
+          "sha256": "fd0375652203187538cbd8920d46018788a3e7dea85ce6586871135dfd34fc8e",
+          "verifiedOn": "2026-12-01",
+          "changedOn": "2026-12-01",
+          "ocr": [
+            {
+              "where": "businessLevy.remarks[4]",
+              "page": 2,
+              "reading": "Im Fall des $ 3 Abs. 3 beträgt der Beitrag abweichend von Abs. 1 je Übernachtung 0,15 € (Bettengeld)."
+            },
+            {
+              "where": "businessLevy.remarks[5]",
+              "page": 2,
+              "reading": "Mit dem Bettengeld sind ausschließlich die besonderen wirtschaftlichen Vorteile aus der Übernachtung einschließlich Frühstück abgegolten."
+            },
+            {
+              "where": "businessLevy.remarks[6]",
+              "page": 2,
+              "reading": "Der Beitrag nach 8 4 Abs. 1 beträgt 7,50 v. H. des Messbetrages. Der Beitrag wird nicht erhoben, wenn er weniger als 10,- € beträgt.",
+              "digitsUnread": true
+            },
+            {
+              "where": "businessLevy.remarks[7]",
+              "page": 3,
+              "reading": "Die Beitragsschuld gemäß 8 6 Abs. 2 wird abweichend von Absatz 1 Satz 1 monatlich festgesetzt."
+            },
+            {
+              "where": "businessLevy.remarks[8]",
+              "page": 3,
+              "reading": "Beitragspflichtige nach $ 3 Abs. 3 haben die Anzahl der bei ihnen gegen Entgelt beherbergten Personen der Gemeinde innerhalb von 2 Tagen nach Ablauf eines jeden Kalendermonats anzuzeigen."
+            },
+            {
+              "where": "businessLevy.remarks[9]",
+              "page": 3,
+              "reading": "Die Anzeige erfolgt mit der Meldung nach 8 7 Abs. 1 der Kurtaxesatzung vom 15.10.2026."
+            }
+          ]
+        }
+      },
+      "levy": {
+        "name": "Kurtaxe",
+        "source": "satzung",
+        "counting": {
+          "countsDepartureDay": false,
+          "quote": "Der Tag der Ankunft und der Tag der Abreise werden zusammen als ein Aufenthaltstag gerechnet."
+        },
+        "periods": [
+          {
+            "label": "Ganzjährig",
+            "ranges": [
+              {
+                "from": "01-01",
+                "to": "12-31"
+              }
+            ],
+            "adult": {
+              "cents": 210,
+              "quote": "Die Kurtaxe beträgt je Person und Aufenthaltstag 2,10 €.",
+              "source": "aenderung2024"
+            },
+            "children": [
+              {
+                "underAge": 16,
+                "cents": 0,
+                "quote": "Kinder bis zum vollendeten 16. Lebensjahr."
+              }
+            ]
+          }
+        ],
+        "maxNights": null,
+        "exemptions": [
+          {
+            "text": "Ortsfremde, die höchstens 2 Tage in der Gemeinde bleiben (Passanten mit einer Übernachtung)",
+            "quote": "Ortsfremde Personen, die sich in der Gemeinde nicht länger als 2 Tage aufhalten (Passanten mit einer Übernachtung)."
+          },
+          {
+            "text": "Menschen mit einem Grad der Behinderung von 100 sowie Kranke und Schwerbehinderte, solange sie Kureinrichtungen und Veranstaltungen nicht besuchen können",
+            "quote": "Schwerbehinderte Personen mit einem Grad der Behinderung von 100 sowie kranke und schwerbehinderte Personen, solange sie nicht in der Lage sind, Kureinrichtungen und Veranstaltungen zu besuchen."
+          },
+          {
+            "text": "Begleitpersonen von Menschen mit einem Grad der Behinderung von 100, die laut Ausweis auf ständige Begleitung angewiesen sind",
+            "quote": "Die Begleitperson eines Behinderten mit einem GdB von 100, der laut amtlichem Ausweis auf ständige Begleitung angewiesen ist."
+          },
+          {
+            "text": "Familienbesucher von Einwohnern, die unentgeltlich im Haushalt aufgenommen werden und keine Kureinrichtungen nutzen",
+            "quote": "Familienbesuche von Einwohnern, die in deren Haushalt unentgeltlich aufgenommen werden und keine Kureinrichtungen in Anspruch nehmen bzw. Veranstaltungen besuchen."
+          },
+          {
+            "text": "Teilnehmer von Schullandheimaufenthalten",
+            "quote": "Teilnehmer von Schullandheimaufenthalten."
+          },
+          {
+            "text": "Ortsfremde, die sich aus beruflichen Gründen in der Gemeinde aufhalten, zum Beispiel Monteure",
+            "quote": "Ortsfremde Personen, die sich aus beruflichen Gründen in der Gemeinde aufhalten (z.B. Monteure)."
+          },
+          {
+            "text": "Wer in der Gemeinde arbeitet oder in Ausbildung ist, sowie Personen in Akutkrankenhäusern",
+            "quote": "Die Kurtaxe wird nicht von Personen in Akutkrankenhäusern, sowie von ortsfremden Personen und von Einwohnern erhoben, die in der Gemeinde Glottertal arbeiten oder Ausbildung stehen."
+          }
+        ],
+        "remarks": [
+          {
+            "text": "Wer beruflich an einer Tagung oder Veranstaltung teilnimmt, ist auf Antrag für die ersten drei Tage des Aufenthalts befreit; mitreisende Personen nicht.",
+            "quote": "Auf Antrag werden Personen, die sich aus beruflichen Gründen zur Teilnahme an Tagungen oder sonstigen Veranstaltungen in der Gemeinde aufhalten, für die Dauer der ersten drei Tage des Aufenthaltes von der Kurtaxe befreit. Dies gilt nicht für mitreisende Personen."
+          },
+          {
+            "text": "Menschen mit einem Grad der Behinderung von 50 bis 90 zahlen die Hälfte.",
+            "quote": "Schwerbehinderte Personen mit einem Grad der Behinderung von 50-90 um 50 %."
+          },
+          {
+            "text": "Ihre Begleitperson zahlt ebenfalls die Hälfte, wenn sie laut amtlichem Ausweis auf ständige Begleitung angewiesen sind.",
+            "quote": "Die Begleitperson eines Behinderten mit einem GdB von 50-90, der laut amtlichen Ausweis auf ständige Begleitung angewiesen ist, um 50 %."
+          },
+          {
+            "text": "Wer Einkünfte bis zum doppelten Regelsatz nach dem Bundessozialhilfegesetz hat, zahlt 15 % weniger.",
+            "quote": "Personen, deren Einkünfte den doppelten Regelsatz nach dem Bundessozialhilfegesetz nicht überschreiten, um 15 %."
+          },
+          {
+            "text": "Wer über einen Träger der Sozial- oder Jugendhilfe, der Sozialversicherung oder der Kriegsopferfürsorge ein Heilverfahren macht, zahlt 15 % weniger.",
+            "quote": "Personen, die über Träger der öffentlichen Sozial- und Jugendhilfe, der Sozialversicherung und der Kriegsopferfürsorge sich einem Heilverfahren unterziehen, um 15 %."
+          },
+          {
+            "text": "Diese Ermäßigungen gibt es nur auf Antrag.",
+            "quote": "Die Kurtaxe wird auf Antrag ermäßigt für:"
+          },
+          {
+            "text": "Mehrere Ermäßigungen bekommt ein Gast nicht nebeneinander.",
+            "quote": "Die Ermäßigungen nach Nr. 1 - 4 werden nicht nebeneinander gewährt."
+          },
+          {
+            "text": "Die Frist von 2 Tagen für Passanten berechnet die Satzung nach derselben Regel wie die Aufenthaltstage (§ 3 Abs. 3).",
+            "quote": "Für die Berechnung dieser Frist gilt § 3 Abs. 3 entsprechend."
+          },
+          {
+            "text": "Kurtaxepflichtig sind auch ortsfremde Personen, die sich beruflich zur Teilnahme an Tagungen oder Veranstaltungen in der Gemeinde aufhalten.",
+            "source": "aenderung2026",
+            "quote": "Kurtaxepflichtig sind darüber hinaus ortsfremde Personen, die sich aus beruflichen Gründen zur Teilnahme an Tagungen oder sonstigen Veranstaltungen in der Gemeinde Glottertal aufhalten."
+          },
+          {
+            "text": "Du händigst jedem Gast eine KONUS-Gästekarte aus; sie gilt nach den Bedingungen der Schwarzwald Tourismus GmbH auch für Bus und Bahn im Schwarzwald.",
+            "quote": "Der Gastgeber ist verpflichtet, dem Gast eine KONUS-Gästekarte auszuhändigen. (2) Die KONUS-Gästekarte berechtigt für die Dauer ihrer Gültigkeit zum Besuch und zur Benutzung der Einrichtungen und Veranstaltungen, die die Gemeinde für Kur- und Erholungszwecke bereitstellt bzw. durchführt sowie zur Nutzung des Systems KONUS (Kostenlose Nutzung von Bus und Bahn im Schwarzwald) nach den Bedingungen der Schwarzwald Tourismus GmbH."
+          },
+          {
+            "text": "Für die Meldung nutzt du das elektronische Meldeverfahren, das die Gemeinde kostenlos bereitstellt.",
+            "quote": "Für die Meldung ist das von der Gemeinde unentgeltlich bereitgestellte elektronische Meldeverfahren zu verwenden."
+          },
+          {
+            "text": "Ab 2027 beträgt die Kurtaxe ganzjährig 3,00 € je Person und Aufenthaltstag einschließlich 7 % Umsatzsteuer (2,8037 € netto).",
+            "quote": "Die Kurtaxe beträgt ganzjährig je Person und Aufenthaltstag 2,8037 € (netto) bzw. 3,0000 € (brutto, einschließlich 7 % Umsatzsteuer).",
+            "source": "satzung2027"
+          },
+          {
+            "text": "Ab 2027 sind ortsfremde Tagesgäste befreit, die nicht übernachten; die Befreiung für Passanten mit einer Übernachtung steht nicht mehr in der Satzung.",
+            "quote": "Ortsfremde Personen, die nicht übernachten (Tagesgäste).",
+            "source": "satzung2027"
+          },
+          {
+            "text": "Ab 2027 zahlt auf Antrag 33,33 % weniger, wer über einen Träger der Sozial- oder Jugendhilfe, der Sozialversicherung oder der Kriegsopferfürsorge ein Heilverfahren macht.",
+            "quote": "Personen, die über Träger der öffentlichen Sozial- und Jugendhilfe, der Sozialversicherung und der Kriegsopferfürsorge sich einem Heilverfahren unterziehen, um 33,33 %.",
+            "source": "satzung2027"
+          },
+          {
+            "text": "Ab 2027 gibt es nur noch drei Ermäßigungen; die 15 % weniger für Gäste mit Einkünften bis zum doppelten Regelsatz entfallen.",
+            "quote": "Die Ermäßigungen nach Nr. 1 - 3 werden nicht nebeneinander gewährt.",
+            "source": "satzung2027"
+          },
+          {
+            "text": "Ab 2027 gilt deine Gästemeldung mit den Nachweisen als Antrag auf Befreiung oder Ermäßigung.",
+            "quote": "Die Gästemeldungen gemäß § 7 Abs. 6 mit den dazugehörigen Nachweisen gelten als Antragstellung für Befreiungen und Ermäßigungen.",
+            "source": "satzung2027"
+          },
+          {
+            "text": "Ab 2027 händigst du die KONUS-Gästekarte am Anreisetag aus.",
+            "quote": "Der Gastgeber ist verpflichtet, dem Gast die KONUS-Gästekarte am Anreisetag auszuhändigen",
+            "source": "satzung2027"
+          },
+          {
+            "text": "Ab 2027 zahlst du die Beträge eines Kalendermonats zu der Fälligkeit, die in der Zahlungsaufforderung der Gemeinde steht.",
+            "quote": "nach der in der Zahlungsaufforderung der Gemeinde angegebenen Fälligkeit zu entrichten.",
+            "source": "satzung2027"
+          }
+        ],
+        "hostDuty": {
+          "text": "Wer Gäste beherbergt, zieht die Kurtaxe von ihnen ein, führt sie an die Gemeinde ab und haftet für den vollständigen und richtigen Einzug.",
+          "quote": "Die nach § 7 Abs. 1 und 2 Meldepflichtigen haben die Kurtaxe von den kurtaxepflichtigen Personen einzuziehen und an die Gemeinde abzuführen. Sie haften der Gemeinde gegenüber für den vollständigen und richtigen Einzug der Kurtaxe."
+        },
+        "deadline": {
+          "text": "Die Beträge eines Kalendermonats zahlst du zu der Fälligkeit, die im Bescheid der Gemeinde steht.",
+          "quote": "Die im Laufe eines Kalendermonats fällig gewordenen Beträge an Kurtaxe sind jeweils nach der im Bescheid angegebenen Fälligkeit zu entrichten."
+        },
+        "reporting": {
+          "text": "Gäste meldest du innerhalb von zwei Tagen nach der Ankunft an und nach der Abreise ab.",
+          "quote": "innerhalb von zwei Tagen nach Ankunft bzw. Abreise an- bzw. abzumelden."
+        },
+        "oneNight": {
+          "cents": 0,
+          "text": "Wer nur eine Nacht bleibt, zahlt nichts (Passanten mit einer Übernachtung).",
+          "quote": "Ortsfremde Personen, die sich in der Gemeinde nicht länger als 2 Tage aufhalten (Passanten mit einer Übernachtung)."
+        },
+        "reduced": [
+          {
+            "label": "Menschen mit einem Grad der Behinderung von 50 bis 90",
+            "quote": "Schwerbehinderte Personen mit einem Grad der Behinderung von 50-90 um 50 %.",
+            "percentOff": 50
+          },
+          {
+            "label": "Begleitperson bei einem Grad der Behinderung von 50 bis 90 (laut Ausweis)",
+            "quote": "Die Begleitperson eines Behinderten mit einem GdB von 50-90, der laut amtlichen Ausweis auf ständige Begleitung angewiesen ist, um 50 %.",
+            "percentOff": 50
+          }
+        ],
+        "newRules": {
+          "from": "2027-01-01",
+          "text": "eine neue Satzung mit ganzjährig 3,00 € je Person und Tag einschließlich 7 % Umsatzsteuer statt 2,10 €; Passanten mit einer Übernachtung sind dann nicht mehr befreit, die Ermäßigung bei einem Heilverfahren steigt von 15 auf 33,33 %, und die Ermäßigung für Gäste mit geringen Einkünften entfällt.",
+          "quote": "Diese Satzung tritt am 01.01.2027 in Kraft. Gleichzeitig treten die Kurtaxesatzung vom 28.10.2021 sowie die Satzungen zur Änderung der Kurtaxesatzung vom 16.05.2024 und 27.11.2025 außer Kraft.",
+          "source": "satzung2027"
+        }
+      },
+      "lodgingTax": null,
+      "registration": {
+        "required": false,
+        "source": "bnetza",
+        "asOf": "2026-10-26",
+        "quote": "Stand: 26.10.2026"
+      },
+      "businessLevy": {
+        "name": "Fremdenverkehrsbeitrag",
+        "source": "fvb",
+        "payer": {
+          "text": "Zahlen musst du, wenn du in Glottertal selbstständig tätig bist und dir der Fremdenverkehr unmittelbar oder mittelbar besondere wirtschaftliche Vorteile bringt.",
+          "quote": "Von allen juristischen Personen und allen natürlichen Personen, die eine selbständige Tätigkeit ausüben und denen in der Gemeinde Glottertal aus dem Kurbetrieb oder dem Fremdenverkehr unmittelbar oder mittelbar besondere wirtschaftliche Vorteile erwachsen, wird ein Beitrag zur Förderung des Fremdenverkehrs und des Erholungs- und Kurbetriebes (Fremdenverkehrsbeitrag) erhoben."
+        },
+        "letting": [
+          {
+            "label": "Beherbergungsbetriebe einschließlich der privaten Zimmervermieter (Bettengeld)",
+            "quote": "Der Beitrag beträgt für die Beitragspflichtigen nach § 3 Abs. 2.1 0,15 € je Person und Übernachtung (Bettengeld).",
+            "perNight": {
+              "cents": 15,
+              "perGuest": true
+            },
+            "source": "fvbAe"
+          }
+        ],
+        "reporting": {
+          "text": "Du gibst dem Bürgermeisteramt über alle Übernachtungen Auskunft.",
+          "quote": "Bei der Veranlagung nach § 3 Abs. 2.1 haben die Beitragspflichtigen dem Bürgermeisteramt über alle Übernachtungen Auskunft zu erteilen."
+        },
+        "deadline": {
+          "text": "Der Beitrag ist einen Monat nach Bekanntgabe des Beitragsbescheids fällig.",
+          "quote": "Die Beitragsschuld wird innerhalb eines Monats nach Bekanntgabe des Beitragsbescheids zur Zahlung fällig."
+        },
+        "exemptions": [],
+        "remarks": [
+          {
+            "text": "Bei Beherbergungsbetrieben einschließlich der privaten Zimmervermieter richtet sich der Beitrag nach der Zahl der erreichten Übernachtungen.",
+            "quote": "Bei Beherbergungsbetrieben einschließlich der privaten Zimmervermieter durch die Zahl der erreichten Übernachtungen nach Maßgabe des § 4 der Satzung"
+          },
+          {
+            "text": "Bei Ferienwohnungs- und Privatzimmervermietern sind mit dem Bettengeld die wirtschaftlichen Vorteile aller Umsätze durch Übernachtung einschließlich Frühstück abgegolten.",
+            "quote": "Ferienwohnung- und Privatzimmervermieter) sind mit dem Bettengeld (§ 6 Abs. 1) die wirtschaftlichen Vorteile aller Umsätze durch Übernachtung einschließlich Frühstück abgegolten"
+          },
+          {
+            "text": "Der Beitrag entsteht am letzten Aufenthaltstag der beherbergten Person.",
+            "quote": "Der Beitrag nach den §§ 4 und 6 Abs. 1 (Bettengeld) entsteht am letzten Aufenthaltstag der beherbergten Person in der Gemeinde."
+          },
+          {
+            "text": "Für Umsätze von Beherbergungsbetrieben und privaten Zimmervermietern, die das Bettengeld nicht abgilt, und für alle anderen Beitragspflichtigen beträgt der Beitrag 5,5 % des Messbetrags; für kleine Beträge nennt die Satzung noch eine Grenze in DM, unter der kein Beitrag erhoben wird.",
+            "quote": "Für Beherbergungsbetriebe und private Zimmervermieter – soweit nicht nach Abs. 1 i.V. mit § 4 abgegolten – und für alle anderen Beitragspflichtigen nach § 3 Abs. 2.2 beträgt der Beitrag für ein Haushaltsjahr 5,5 v. H. des Messbetrages nach § 5 Abs. 2 und 3. Der Beitrag wird nicht erhoben, wenn er voraussichtlich weniger als 10, -- DM beträgt."
+          },
+          {
+            "text": "Ab 2027 gilt eine neue Fremdenverkehrsbeitragssatzung; das Bettengeld bleibt bei 0,15 € je Übernachtung.",
+            "quote": "Im Fall des § 3 Abs. 3 beträgt der Beitrag abweichend von Abs. 1 je Übernachtung 0,15 € (Bettengeld).",
+            "source": "fvb2027"
+          },
+          {
+            "text": "Ab 2027 sind mit dem Bettengeld nur die Vorteile aus der Übernachtung einschließlich Frühstück abgegolten.",
+            "quote": "Mit dem Bettengeld sind ausschließlich die besonderen wirtschaftlichen Vorteile aus der Übernachtung einschließlich Frühstück abgegolten.",
+            "source": "fvb2027"
+          },
+          {
+            "text": "Ab 2027 beträgt der Beitrag für die übrigen Umsätze 7,50 % des Messbetrags; unter 10 € wird er nicht erhoben.",
+            "quote": "Der Beitrag nach § 4 Abs. 1 beträgt 7,50 v. H. des Messbetrages. Der Beitrag wird nicht erhoben, wenn er weniger als 10,- € beträgt.",
+            "source": "fvb2027"
+          },
+          {
+            "text": "Ab 2027 setzt die Gemeinde das Bettengeld monatlich fest.",
+            "quote": "Die Beitragsschuld gemäß § 6 Abs. 2 wird abweichend von Absatz 1 Satz 1 monatlich festgesetzt.",
+            "source": "fvb2027"
+          },
+          {
+            "text": "Ab 2027 meldest du der Gemeinde jeden Monat innerhalb von 2 Tagen nach Monatsende, wie viele Personen du gegen Entgelt beherbergt hast.",
+            "quote": "Beitragspflichtige nach § 3 Abs. 3 haben die Anzahl der bei ihnen gegen Entgelt beherbergten Personen der Gemeinde innerhalb von 2 Tagen nach Ablauf eines jeden Kalendermonats anzuzeigen.",
+            "source": "fvb2027"
+          },
+          {
+            "text": "Ab 2027 geht diese Anzeige mit der Gästemeldung zur Kurtaxe.",
+            "quote": "Die Anzeige erfolgt mit der Meldung nach § 7 Abs. 1 der Kurtaxesatzung vom 15.10.2026.",
+            "source": "fvb2027"
+          }
+        ]
+      },
+      "checked": {
+        "on": "2026-12-01",
+        "by": "agent"
+      },
+      "ocrCompared": {
+        "on": "2026-12-01",
+        "by": "agent"
+      },
+      "url": "https://keyset.cloud/kurtaxe/glottertal/",
+      "calculation": {
+        "countsDepartureDay": false,
+        "maxDays": null,
+        "maxPerStay": null,
+        "childLimits": [
+          16
+        ],
+        "periods": [
+          {
+            "label": "Ganzjährig",
+            "ranges": [
+              [
+                "01-01",
+                "12-31"
+              ]
+            ],
+            "adult": 210,
+            "children": [
+              0
+            ],
+            "reduced": [
+              105,
+              105
+            ]
+          }
+        ],
+        "reduced": [
+          {
+            "label": "Menschen mit einem Grad der Behinderung von 50 bis 90",
+            "onApplication": false
+          },
+          {
+            "label": "Begleitperson bei einem Grad der Behinderung von 50 bis 90 (laut Ausweis)",
+            "onApplication": false
+          }
+        ],
+        "oneNight": 0
+      }
+    },
+    {
       "slug": "hagnau-am-bodensee",
       "name": "Gemeinde Hagnau am Bodensee",
       "short": "Hagnau",
@@ -18094,24 +18711,40 @@
           "kind": "municipality",
           "inForce": "2023-07-01",
           "sha256": "25f26b0078f03b92faae83586ee532a954081fce0b30d86474b5bea14ab835bb",
-          "verifiedOn": "2026-11-30",
+          "verifiedOn": "2026-12-01",
           "changedOn": "2026-10-14"
         },
         "bote2027": {
-          "title": "Adam-Riese-Bote der Stadt Bad Staffelstein vom 19.11.2026: Änderung der Satzung für die Erhebung eines Kurbeitrages (KBS), in Kraft ab 01.01.2027",
+          "title": "Adam-Riese-Bote, Amtliches Mitteilungsblatt der Stadt Bad Staffelstein, vom 19.11.2026: Wortlaut der Änderungen der Kurbeitragssatzung (KBS) und der Fremdenverkehrsbeitragssatzung, in Kraft ab 01.01.2027",
           "url": "https://www.bad-staffelstein.de/de-wAssets/docs/pdf/bad-kurier/2026-11-19_ar-bote.pdf",
           "kind": "municipality",
           "inForce": "2027-01-01",
           "sha256": "1e47a27fd0f18500d1c6489ca63e979a238c5a6bddb9cd4114839940eb19231f",
-          "verifiedOn": "2026-11-30",
+          "verifiedOn": "2026-12-01",
           "changedOn": "2026-11-27"
+        },
+        "bekanntmachung": {
+          "title": "Stadt Bad Staffelstein, Bekanntmachung an der Amtstafel vom 29.10.2026 (angeheftet 30.10.2026): Dritte Satzung zur Änderung der Satzung für die Erhebung eines Kurbeitrages (KBS)",
+          "url": "https://www.bad-staffelstein.de/de-wAssets/docs/pdf/rathaus/amtstafel/bek_dritte_aenderung_kurbeitrag.pdf",
+          "kind": "gazette",
+          "sha256": "735384f5d5f2cb025f7aeef86152948ac267cc30014b8012e96d43c914020556",
+          "verifiedOn": "2026-12-01",
+          "changedOn": "2026-12-01"
+        },
+        "fvbBekanntmachung": {
+          "title": "Stadt Bad Staffelstein, Bekanntmachung an der Amtstafel vom 29.10.2026 (angeheftet 30.10.2026): Dritte Satzung zur Änderung der Satzung für die Erhebung eines Fremdenverkehrsbeitrages",
+          "url": "https://www.bad-staffelstein.de/de-wAssets/docs/pdf/rathaus/amtstafel/bek_dritte_aenderung_fremdenverkehrsbeitrag.pdf",
+          "kind": "gazette",
+          "sha256": "393ba8b27407f6973f047815a9999339df446ed664aca71942982218d00943b3",
+          "verifiedOn": "2026-12-01",
+          "changedOn": "2026-12-01"
         },
         "bnetza": {
           "title": "Bundesnetzagentur, Gebiete mit Registrierungsverfahren für Kurzzeitvermietung",
           "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/Kurzzeitvermietung/_func/Area-Liste-xls.html?nn=686258",
           "kind": "federal",
           "sha256": "7f933e999019720023f3efcb832586f684c8164ecfae17b86701bd527113307b",
-          "verifiedOn": "2026-11-30",
+          "verifiedOn": "2026-12-01",
           "changedOn": "2026-11-02"
         },
         "fvb": {
@@ -18121,7 +18754,7 @@
           "inForce": "1991-01-01",
           "changedOn": "2026-10-15",
           "sha256": "78a353ab17664f8020771364b2838d6565c5d3f17e5f575cf727adbd08024916",
-          "verifiedOn": "2026-11-30"
+          "verifiedOn": "2026-12-01"
         }
       },
       "levy": {
@@ -18149,12 +18782,7 @@
                 ],
                 "adult": {
                   "cents": 250,
-                  "quote": "Im Kurbezirk I beträgt der Beitrag pro Aufenthaltstag 1. für Personen ab dem vollendeten 18. Lebensjahr 2,50 €,",
-                  "next": {
-                    "cents": 300,
-                    "quote": "Im Kurbezirk I beträgt der Beitrag pro Aufenthaltstag 1. für Personen ab dem vollendeten 18. Lebensjahr 3,00 €,",
-                    "source": "bote2027"
-                  }
+                  "quote": "Im Kurbezirk I beträgt der Beitrag pro Aufenthaltstag 1. für Personen ab dem vollendeten 18. Lebensjahr 2,50 €,"
                 },
                 "children": [
                   {
@@ -18165,12 +18793,7 @@
                   {
                     "underAge": 18,
                     "cents": 175,
-                    "quote": "2. für Jugendliche ab dem vollendeten 14. Lebensjahr bis zum vollendeten 18. Lebensjahr 1,75 €.",
-                    "next": {
-                      "cents": 250,
-                      "quote": "2. für Jugendliche ab dem vollendeten 14. Lebensjahr bis zum vollendeten 18. Lebensjahr 2,50 €.",
-                      "source": "bote2027"
-                    }
+                    "quote": "2. für Jugendliche ab dem vollendeten 14. Lebensjahr bis zum vollendeten 18. Lebensjahr 1,75 €."
                   }
                 ]
               }
@@ -18193,12 +18816,7 @@
                 ],
                 "adult": {
                   "cents": 200,
-                  "quote": "Im Kurbezirk II beträgt der Beitrag pro Aufenthaltstag 1. für Personen ab dem vollendeten 18. Lebensjahr 2,00 €,",
-                  "next": {
-                    "cents": 250,
-                    "quote": "Im Kurbezirk II beträgt der Beitrag pro Aufenthaltstag 1. für Personen ab dem vollendeten 18. Lebensjahr 2,50 €,",
-                    "source": "bote2027"
-                  }
+                  "quote": "Im Kurbezirk II beträgt der Beitrag pro Aufenthaltstag 1. für Personen ab dem vollendeten 18. Lebensjahr 2,00 €,"
                 },
                 "children": [
                   {
@@ -18209,12 +18827,7 @@
                   {
                     "underAge": 18,
                     "cents": 150,
-                    "quote": "2. für Jugendliche ab dem vollendeten 14. Lebensjahr bis zum vollendeten 18. Lebensjahr 1,50 €.",
-                    "next": {
-                      "cents": 200,
-                      "quote": "2. für Jugendliche ab dem vollendeten 14. Lebensjahr bis zum vollendeten 18. Lebensjahr 2,00 €.",
-                      "source": "bote2027"
-                    }
+                    "quote": "2. für Jugendliche ab dem vollendeten 14. Lebensjahr bis zum vollendeten 18. Lebensjahr 1,50 €."
                   }
                 ]
               }
@@ -18229,10 +18842,6 @@
         },
         "exemptions": [
           {
-            "text": "Menschen mit einem Grad der Behinderung von 100 oder den Merkzeichen aG, Bl oder H und ihre Begleitperson zahlen 50 %",
-            "quote": "Für Schwerbehinderte, die den Behindertenausweis mit einem Grad der Behinderung von 100 % oder dem Zusatz \"aG\", \"Bl\" oder \"H\" vorlegen, und deren nachgewiesene notwendige Begleitperson (Zusatz \"B\") wird eine Ermäßigung von 50 % auf den Kurbeitrag gewährt."
-          },
-          {
             "text": "Wer nur beruflich oder zur Ausbildung in der Stadt ist, nicht aber mitreisende Familienangehörige",
             "quote": "2. Personen, die sich nur zur Berufsausübung oder Berufsausbildung im Erhebungsgebiet aufhalten. Dies gilt nicht für die mitreisenden Familienangehörigen."
           },
@@ -18243,9 +18852,33 @@
         ],
         "remarks": [
           {
+            "text": "Mit einem Grad der Behinderung von 100 oder den Merkzeichen aG, Bl oder H zahlt dein Gast auf Vorlage des Ausweises 50 % des Kurbeitrags, ebenso seine nachgewiesene notwendige Begleitperson (Merkzeichen B).",
+            "quote": "Für Schwerbehinderte, die den Behindertenausweis mit einem Grad der Behinderung von 100 % oder dem Zusatz \"aG\", \"Bl\" oder \"H\" vorlegen, und deren nachgewiesene notwendige Begleitperson (Zusatz \"B\") wird eine Ermäßigung von 50 % auf den Kurbeitrag gewährt."
+          },
+          {
             "text": "Ab 2027 wird der Kurbeitrag für höchstens 28 statt 21 Tage pro Jahr berechnet, auch über mehrere Aufenthalte im Kalenderjahr.",
             "quote": "wird längstens für 28 Tage pro Jahr berechnet. Dies gilt auch für mehrere Aufenthalte im Kalenderjahr.",
             "source": "bote2027"
+          },
+          {
+            "text": "Ab 2027 zahlen im Kurbezirk I Erwachsene ab 18 Jahren 3,00 € und Jugendliche von 14 bis 17 Jahren 2,50 € je Aufenthaltstag.",
+            "quote": "Im Kurbezirk I beträgt der Beitrag pro Aufenthaltstag 1. für Personen ab dem vollendeten 18. Lebensjahr 3,00 €, 2. für Jugendliche ab dem vollendeten 14. Lebensjahr bis zum vollendeten 18. Lebensjahr 2,50 €.",
+            "source": "bote2027"
+          },
+          {
+            "text": "Ab 2027 zahlen im Kurbezirk II Erwachsene ab 18 Jahren 2,50 € und Jugendliche von 14 bis 17 Jahren 2,00 € je Aufenthaltstag.",
+            "quote": "Im Kurbezirk II beträgt der Beitrag pro Aufenthaltstag 1. für Personen ab dem vollendeten 18. Lebensjahr 2,50 €, 2. für Jugendliche ab dem vollendeten 14. Lebensjahr bis zum vollendeten 18. Lebensjahr 2,00 €.",
+            "source": "bote2027"
+          },
+          {
+            "text": "Ab 2027 musst du den Beauftragten der Stadt jederzeit Einsicht in deine Meldeunterlagen geben, jede Auskunft zum Kurbeitrag erteilen und die Meldeunterlagen auf Anforderung vorlegen.",
+            "quote": "Die Inhaber der Beherbergungsbetriebe oder deren Vertreter sind verpflichtet, den von der Stadtverwaltung Beauftragten jederzeit Einsicht in die Meldeunterlagen und die zur Feststellung der Anwesenheit von kurbeitragspflichtigen Personen vorgesehenen Einrichtungen zu gewähren sowie jede den Kurbeitrag betreffende Auskunft zu geben. Die Meldeunterlagen sind auf Anforderung vorzulegen.",
+            "source": "bote2027"
+          },
+          {
+            "text": "Die Dritte Satzung zur Änderung der Kurbeitragssatzung hat der Stadtrat am 29.09.2026 beschlossen; sie liegt im Rathaus (I. Stock, Zimmer Nr. 9) zur Einsicht aus.",
+            "quote": "Der Stadtrat Bad Staffelstein hat in seiner Sitzung am 29.09.2026 die Dritte Satzung zur Änderung der Satzung für die Erhebung eines Kurbeitrages (KBS) beschlossen. Die Satzung liegt im Rathaus der Stadt Bad Staffelstein, I. Stock, Zimmer Nr. 9 während der allgemeinen Geschäftsstunden zur Einsichtnahme auf.",
+            "source": "bekanntmachung"
           }
         ],
         "hostDuty": {
@@ -18253,7 +18886,7 @@
           "quote": "Die Inhaber der Beherbergungsbetriebe sind weiterhin verpflichtet, den Kurbeitrag von den Beitragspflichtigen einzuheben und haften neben den Beitragspflichtigen der Stadt gegenüber für den Eingang des Beitrages als Gesamtschuldner."
         },
         "deadline": {
-          "text": "Die Gäste meldest du spätestens am Tag nach der Anreise; den Beitrag setzt die Stadt danach fest.",
+          "text": "Du meldest deine Gäste der Stadt spätestens am Tag nach der Anreise.",
           "quote": "die Beitragspflichtigen und deren in § 5 Abs. 1 Satz 2 bestimmten Angaben spätestens am Tag nach der Anreise elektronisch mittels des durch die Stadt Bad Staffelstein zur Verfügung gestellten Verfahrens zu melden."
         },
         "reporting": {
@@ -18261,9 +18894,9 @@
           "quote": "Soweit natürliche oder juristische Personen, die Kurbeitragspflichtige beherbergen oder ihnen Wohnraum überlassen, nicht den von der Stadt Bad Staffelstein kostenfrei zur Verfügung gestellten elektronischen Übermittlungsweg nutzen, kann die Übermittlung bei Betrieben mit weniger als 10 Betten auch schriftlich mittels besonderem Meldeschein (Abs. 4) erfolgen.",
           "source": "satzung"
         },
-        "change": {
+        "newRules": {
           "from": "2027-01-01",
-          "text": "Ab dem 1. Januar 2027 steigt der Kurbeitrag auf 3,00 € für Erwachsene und 2,50 € für Jugendliche im Kurbezirk I sowie auf 2,50 € für Erwachsene und 2,00 € für Jugendliche im Kurbezirk II.",
+          "text": "Im Kurbezirk I zahlen Erwachsene 3,00 € (bisher 2,50 €) und Jugendliche von 14 bis 17 Jahren 2,50 € (bisher 1,75 €), im Kurbezirk II 2,50 € (bisher 2,00 €) und 2,00 € (bisher 1,50 €); berechnet wird dann für höchstens 28 statt 21 Tage im Jahr.",
           "quote": "Diese Satzung tritt am 1.1.2027 in Kraft.",
           "source": "bote2027"
         }
@@ -18276,7 +18909,7 @@
         "quote": "Stand: 26.10.2026"
       },
       "checked": {
-        "on": "2026-10-13",
+        "on": "2026-12-01",
         "by": "agent"
       },
       "businessLevy": {
@@ -18328,6 +18961,21 @@
           {
             "text": "Übst du mehrere verschiedenartige selbständige Tätigkeiten aus, wird der Beitrag für jede Tätigkeit gesondert berechnet.",
             "quote": "Übt ein Beitragsschuldner mehrere verschiedenartige selbständige Tätigkeiten aus, so ist der Beitrag für jede Tätigkeit gesondert zu berechnen."
+          },
+          {
+            "text": "Ab 2027 beträgt der Beitragssatz 6 Prozent statt 5 Prozent.",
+            "quote": "Der Beitragssatz beträgt 6 v.H.",
+            "source": "bote2027"
+          },
+          {
+            "text": "Ab 2027 liegt der Mindestbeitragssatz je nach Gewinnanteil am Umsatz zwischen 0,075 und 0,750 Prozent; die Änderung tritt am 1. Januar 2027 in Kraft.",
+            "quote": "Der Mindestbeitragssatz beträgt bei einem – durch Schätzung zu ermittelnden – branchendurchschnittlichen Anteil des Gewinns am Umsatz von 0 – 5 v. H. 0,075 v. H über 5 – 10 v. H. 0,225 v. H. über 10 – 15 v. H. 0,375 v. H. über 15 – 20 v. H. 0,525 v. H. über 20 v. H. 0,750 v. H.“ §2 Diese Satzung tritt am 1.1.2027 in Kraft.",
+            "source": "bote2027"
+          },
+          {
+            "text": "Die Dritte Satzung zur Änderung der Fremdenverkehrsbeitragssatzung hat der Stadtrat am 29.09.2026 beschlossen; sie liegt im Rathaus (I. Stock, Zimmer Nr. 9) zur Einsicht aus.",
+            "quote": "Der Stadtrat Bad Staffelstein hat in seiner Sitzung am 29.09.2026 die Dritte Satzung zur Änderung der Satzung für die Erhebung eines Fremdenverkehrsbeitrages beschlossen. Die Satzung liegt im Rathaus der Stadt Bad Staffelstein, I. Stock, Zimmer Nr. 9 während der allgemeinen Geschäftsstunden zur Einsichtnahme auf.",
+            "source": "fvbBekanntmachung"
           }
         ]
       },
@@ -18353,14 +19001,7 @@
             "children": [
               0,
               175
-            ],
-            "next": {
-              "adult": 300,
-              "children": [
-                0,
-                250
-              ]
-            }
+            ]
           }
         ],
         "zones": [
@@ -18379,14 +19020,7 @@
                 "children": [
                   0,
                   175
-                ],
-                "next": {
-                  "adult": 300,
-                  "children": [
-                    0,
-                    250
-                  ]
-                }
+                ]
               }
             ]
           },
@@ -18405,22 +19039,11 @@
                 "children": [
                   0,
                   150
-                ],
-                "next": {
-                  "adult": 250,
-                  "children": [
-                    0,
-                    200
-                  ]
-                }
+                ]
               }
             ]
           }
-        ],
-        "change": {
-          "from": "2027-01-01",
-          "label": "ab 1. Januar 2027"
-        }
+        ]
       }
     },
     {

@@ -15,24 +15,40 @@
       "kind": "municipality",
       "inForce": "2023-07-01",
       "sha256": "25f26b0078f03b92faae83586ee532a954081fce0b30d86474b5bea14ab835bb",
-      "verifiedOn": "2026-11-30",
+      "verifiedOn": "2026-12-01",
       "changedOn": "2026-10-14"
     },
     "bote2027": {
-      "title": "Adam-Riese-Bote der Stadt Bad Staffelstein vom 19.11.2026: Änderung der Satzung für die Erhebung eines Kurbeitrages (KBS), in Kraft ab 01.01.2027",
+      "title": "Adam-Riese-Bote, Amtliches Mitteilungsblatt der Stadt Bad Staffelstein, vom 19.11.2026: Wortlaut der Änderungen der Kurbeitragssatzung (KBS) und der Fremdenverkehrsbeitragssatzung, in Kraft ab 01.01.2027",
       "url": "https://www.bad-staffelstein.de/de-wAssets/docs/pdf/bad-kurier/2026-11-19_ar-bote.pdf",
       "kind": "municipality",
       "inForce": "2027-01-01",
       "sha256": "1e47a27fd0f18500d1c6489ca63e979a238c5a6bddb9cd4114839940eb19231f",
-      "verifiedOn": "2026-11-30",
+      "verifiedOn": "2026-12-01",
       "changedOn": "2026-11-27"
+    },
+    "bekanntmachung": {
+      "title": "Stadt Bad Staffelstein, Bekanntmachung an der Amtstafel vom 29.10.2026 (angeheftet 30.10.2026): Dritte Satzung zur Änderung der Satzung für die Erhebung eines Kurbeitrages (KBS)",
+      "url": "https://www.bad-staffelstein.de/de-wAssets/docs/pdf/rathaus/amtstafel/bek_dritte_aenderung_kurbeitrag.pdf",
+      "kind": "gazette",
+      "sha256": "735384f5d5f2cb025f7aeef86152948ac267cc30014b8012e96d43c914020556",
+      "verifiedOn": "2026-12-01",
+      "changedOn": "2026-12-01"
+    },
+    "fvbBekanntmachung": {
+      "title": "Stadt Bad Staffelstein, Bekanntmachung an der Amtstafel vom 29.10.2026 (angeheftet 30.10.2026): Dritte Satzung zur Änderung der Satzung für die Erhebung eines Fremdenverkehrsbeitrages",
+      "url": "https://www.bad-staffelstein.de/de-wAssets/docs/pdf/rathaus/amtstafel/bek_dritte_aenderung_fremdenverkehrsbeitrag.pdf",
+      "kind": "gazette",
+      "sha256": "393ba8b27407f6973f047815a9999339df446ed664aca71942982218d00943b3",
+      "verifiedOn": "2026-12-01",
+      "changedOn": "2026-12-01"
     },
     "bnetza": {
       "title": "Bundesnetzagentur, Gebiete mit Registrierungsverfahren für Kurzzeitvermietung",
       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/Kurzzeitvermietung/_func/Area-Liste-xls.html?nn=686258",
       "kind": "federal",
       "sha256": "7f933e999019720023f3efcb832586f684c8164ecfae17b86701bd527113307b",
-      "verifiedOn": "2026-11-30",
+      "verifiedOn": "2026-12-01",
       "changedOn": "2026-11-02"
     },
     "fvb": {
@@ -42,7 +58,7 @@
       "inForce": "1991-01-01",
       "changedOn": "2026-10-15",
       "sha256": "78a353ab17664f8020771364b2838d6565c5d3f17e5f575cf727adbd08024916",
-      "verifiedOn": "2026-11-30"
+      "verifiedOn": "2026-12-01"
     }
   },
   "levy": {
@@ -70,12 +86,7 @@
             ],
             "adult": {
               "cents": 250,
-              "quote": "Im Kurbezirk I beträgt der Beitrag pro Aufenthaltstag 1. für Personen ab dem vollendeten 18. Lebensjahr 2,50 €,",
-              "next": {
-                "cents": 300,
-                "quote": "Im Kurbezirk I beträgt der Beitrag pro Aufenthaltstag 1. für Personen ab dem vollendeten 18. Lebensjahr 3,00 €,",
-                "source": "bote2027"
-              }
+              "quote": "Im Kurbezirk I beträgt der Beitrag pro Aufenthaltstag 1. für Personen ab dem vollendeten 18. Lebensjahr 2,50 €,"
             },
             "children": [
               {
@@ -86,12 +97,7 @@
               {
                 "underAge": 18,
                 "cents": 175,
-                "quote": "2. für Jugendliche ab dem vollendeten 14. Lebensjahr bis zum vollendeten 18. Lebensjahr 1,75 €.",
-                "next": {
-                  "cents": 250,
-                  "quote": "2. für Jugendliche ab dem vollendeten 14. Lebensjahr bis zum vollendeten 18. Lebensjahr 2,50 €.",
-                  "source": "bote2027"
-                }
+                "quote": "2. für Jugendliche ab dem vollendeten 14. Lebensjahr bis zum vollendeten 18. Lebensjahr 1,75 €."
               }
             ]
           }
@@ -114,12 +120,7 @@
             ],
             "adult": {
               "cents": 200,
-              "quote": "Im Kurbezirk II beträgt der Beitrag pro Aufenthaltstag 1. für Personen ab dem vollendeten 18. Lebensjahr 2,00 €,",
-              "next": {
-                "cents": 250,
-                "quote": "Im Kurbezirk II beträgt der Beitrag pro Aufenthaltstag 1. für Personen ab dem vollendeten 18. Lebensjahr 2,50 €,",
-                "source": "bote2027"
-              }
+              "quote": "Im Kurbezirk II beträgt der Beitrag pro Aufenthaltstag 1. für Personen ab dem vollendeten 18. Lebensjahr 2,00 €,"
             },
             "children": [
               {
@@ -130,12 +131,7 @@
               {
                 "underAge": 18,
                 "cents": 150,
-                "quote": "2. für Jugendliche ab dem vollendeten 14. Lebensjahr bis zum vollendeten 18. Lebensjahr 1,50 €.",
-                "next": {
-                  "cents": 200,
-                  "quote": "2. für Jugendliche ab dem vollendeten 14. Lebensjahr bis zum vollendeten 18. Lebensjahr 2,00 €.",
-                  "source": "bote2027"
-                }
+                "quote": "2. für Jugendliche ab dem vollendeten 14. Lebensjahr bis zum vollendeten 18. Lebensjahr 1,50 €."
               }
             ]
           }
@@ -150,10 +146,6 @@
     },
     "exemptions": [
       {
-        "text": "Menschen mit einem Grad der Behinderung von 100 oder den Merkzeichen aG, Bl oder H und ihre Begleitperson zahlen 50 %",
-        "quote": "Für Schwerbehinderte, die den Behindertenausweis mit einem Grad der Behinderung von 100 % oder dem Zusatz \"aG\", \"Bl\" oder \"H\" vorlegen, und deren nachgewiesene notwendige Begleitperson (Zusatz \"B\") wird eine Ermäßigung von 50 % auf den Kurbeitrag gewährt."
-      },
-      {
         "text": "Wer nur beruflich oder zur Ausbildung in der Stadt ist, nicht aber mitreisende Familienangehörige",
         "quote": "2. Personen, die sich nur zur Berufsausübung oder Berufsausbildung im Erhebungsgebiet aufhalten. Dies gilt nicht für die mitreisenden Familienangehörigen."
       },
@@ -164,9 +156,33 @@
     ],
     "remarks": [
       {
+        "text": "Mit einem Grad der Behinderung von 100 oder den Merkzeichen aG, Bl oder H zahlt dein Gast auf Vorlage des Ausweises 50 % des Kurbeitrags, ebenso seine nachgewiesene notwendige Begleitperson (Merkzeichen B).",
+        "quote": "Für Schwerbehinderte, die den Behindertenausweis mit einem Grad der Behinderung von 100 % oder dem Zusatz \"aG\", \"Bl\" oder \"H\" vorlegen, und deren nachgewiesene notwendige Begleitperson (Zusatz \"B\") wird eine Ermäßigung von 50 % auf den Kurbeitrag gewährt."
+      },
+      {
         "text": "Ab 2027 wird der Kurbeitrag für höchstens 28 statt 21 Tage pro Jahr berechnet, auch über mehrere Aufenthalte im Kalenderjahr.",
         "quote": "wird längstens für 28 Tage pro Jahr berechnet. Dies gilt auch für mehrere Aufenthalte im Kalenderjahr.",
         "source": "bote2027"
+      },
+      {
+        "text": "Ab 2027 zahlen im Kurbezirk I Erwachsene ab 18 Jahren 3,00 € und Jugendliche von 14 bis 17 Jahren 2,50 € je Aufenthaltstag.",
+        "quote": "Im Kurbezirk I beträgt der Beitrag pro Aufenthaltstag 1. für Personen ab dem vollendeten 18. Lebensjahr 3,00 €, 2. für Jugendliche ab dem vollendeten 14. Lebensjahr bis zum vollendeten 18. Lebensjahr 2,50 €.",
+        "source": "bote2027"
+      },
+      {
+        "text": "Ab 2027 zahlen im Kurbezirk II Erwachsene ab 18 Jahren 2,50 € und Jugendliche von 14 bis 17 Jahren 2,00 € je Aufenthaltstag.",
+        "quote": "Im Kurbezirk II beträgt der Beitrag pro Aufenthaltstag 1. für Personen ab dem vollendeten 18. Lebensjahr 2,50 €, 2. für Jugendliche ab dem vollendeten 14. Lebensjahr bis zum vollendeten 18. Lebensjahr 2,00 €.",
+        "source": "bote2027"
+      },
+      {
+        "text": "Ab 2027 musst du den Beauftragten der Stadt jederzeit Einsicht in deine Meldeunterlagen geben, jede Auskunft zum Kurbeitrag erteilen und die Meldeunterlagen auf Anforderung vorlegen.",
+        "quote": "Die Inhaber der Beherbergungsbetriebe oder deren Vertreter sind verpflichtet, den von der Stadtverwaltung Beauftragten jederzeit Einsicht in die Meldeunterlagen und die zur Feststellung der Anwesenheit von kurbeitragspflichtigen Personen vorgesehenen Einrichtungen zu gewähren sowie jede den Kurbeitrag betreffende Auskunft zu geben. Die Meldeunterlagen sind auf Anforderung vorzulegen.",
+        "source": "bote2027"
+      },
+      {
+        "text": "Die Dritte Satzung zur Änderung der Kurbeitragssatzung hat der Stadtrat am 29.09.2026 beschlossen; sie liegt im Rathaus (I. Stock, Zimmer Nr. 9) zur Einsicht aus.",
+        "quote": "Der Stadtrat Bad Staffelstein hat in seiner Sitzung am 29.09.2026 die Dritte Satzung zur Änderung der Satzung für die Erhebung eines Kurbeitrages (KBS) beschlossen. Die Satzung liegt im Rathaus der Stadt Bad Staffelstein, I. Stock, Zimmer Nr. 9 während der allgemeinen Geschäftsstunden zur Einsichtnahme auf.",
+        "source": "bekanntmachung"
       }
     ],
     "hostDuty": {
@@ -174,7 +190,7 @@
       "quote": "Die Inhaber der Beherbergungsbetriebe sind weiterhin verpflichtet, den Kurbeitrag von den Beitragspflichtigen einzuheben und haften neben den Beitragspflichtigen der Stadt gegenüber für den Eingang des Beitrages als Gesamtschuldner."
     },
     "deadline": {
-      "text": "Die Gäste meldest du spätestens am Tag nach der Anreise; den Beitrag setzt die Stadt danach fest.",
+      "text": "Du meldest deine Gäste der Stadt spätestens am Tag nach der Anreise.",
       "quote": "die Beitragspflichtigen und deren in § 5 Abs. 1 Satz 2 bestimmten Angaben spätestens am Tag nach der Anreise elektronisch mittels des durch die Stadt Bad Staffelstein zur Verfügung gestellten Verfahrens zu melden."
     },
     "reporting": {
@@ -182,9 +198,9 @@
       "quote": "Soweit natürliche oder juristische Personen, die Kurbeitragspflichtige beherbergen oder ihnen Wohnraum überlassen, nicht den von der Stadt Bad Staffelstein kostenfrei zur Verfügung gestellten elektronischen Übermittlungsweg nutzen, kann die Übermittlung bei Betrieben mit weniger als 10 Betten auch schriftlich mittels besonderem Meldeschein (Abs. 4) erfolgen.",
       "source": "satzung"
     },
-    "change": {
+    "newRules": {
       "from": "2027-01-01",
-      "text": "Ab dem 1. Januar 2027 steigt der Kurbeitrag auf 3,00 € für Erwachsene und 2,50 € für Jugendliche im Kurbezirk I sowie auf 2,50 € für Erwachsene und 2,00 € für Jugendliche im Kurbezirk II.",
+      "text": "Im Kurbezirk I zahlen Erwachsene 3,00 € (bisher 2,50 €) und Jugendliche von 14 bis 17 Jahren 2,50 € (bisher 1,75 €), im Kurbezirk II 2,50 € (bisher 2,00 €) und 2,00 € (bisher 1,50 €); berechnet wird dann für höchstens 28 statt 21 Tage im Jahr.",
       "quote": "Diese Satzung tritt am 1.1.2027 in Kraft.",
       "source": "bote2027"
     }
@@ -197,7 +213,7 @@
     "quote": "Stand: 26.10.2026"
   },
   "checked": {
-    "on": "2026-10-13",
+    "on": "2026-12-01",
     "by": "agent"
   },
   "businessLevy": {
@@ -249,6 +265,21 @@
       {
         "text": "Übst du mehrere verschiedenartige selbständige Tätigkeiten aus, wird der Beitrag für jede Tätigkeit gesondert berechnet.",
         "quote": "Übt ein Beitragsschuldner mehrere verschiedenartige selbständige Tätigkeiten aus, so ist der Beitrag für jede Tätigkeit gesondert zu berechnen."
+      },
+      {
+        "text": "Ab 2027 beträgt der Beitragssatz 6 Prozent statt 5 Prozent.",
+        "quote": "Der Beitragssatz beträgt 6 v.H.",
+        "source": "bote2027"
+      },
+      {
+        "text": "Ab 2027 liegt der Mindestbeitragssatz je nach Gewinnanteil am Umsatz zwischen 0,075 und 0,750 Prozent; die Änderung tritt am 1. Januar 2027 in Kraft.",
+        "quote": "Der Mindestbeitragssatz beträgt bei einem – durch Schätzung zu ermittelnden – branchendurchschnittlichen Anteil des Gewinns am Umsatz von 0 – 5 v. H. 0,075 v. H über 5 – 10 v. H. 0,225 v. H. über 10 – 15 v. H. 0,375 v. H. über 15 – 20 v. H. 0,525 v. H. über 20 v. H. 0,750 v. H.“ §2 Diese Satzung tritt am 1.1.2027 in Kraft.",
+        "source": "bote2027"
+      },
+      {
+        "text": "Die Dritte Satzung zur Änderung der Fremdenverkehrsbeitragssatzung hat der Stadtrat am 29.09.2026 beschlossen; sie liegt im Rathaus (I. Stock, Zimmer Nr. 9) zur Einsicht aus.",
+        "quote": "Der Stadtrat Bad Staffelstein hat in seiner Sitzung am 29.09.2026 die Dritte Satzung zur Änderung der Satzung für die Erhebung eines Fremdenverkehrsbeitrages beschlossen. Die Satzung liegt im Rathaus der Stadt Bad Staffelstein, I. Stock, Zimmer Nr. 9 während der allgemeinen Geschäftsstunden zur Einsichtnahme auf.",
+        "source": "fvbBekanntmachung"
       }
     ]
   },
@@ -274,14 +305,7 @@
         "children": [
           0,
           175
-        ],
-        "next": {
-          "adult": 300,
-          "children": [
-            0,
-            250
-          ]
-        }
+        ]
       }
     ],
     "zones": [
@@ -300,14 +324,7 @@
             "children": [
               0,
               175
-            ],
-            "next": {
-              "adult": 300,
-              "children": [
-                0,
-                250
-              ]
-            }
+            ]
           }
         ]
       },
@@ -326,21 +343,10 @@
             "children": [
               0,
               150
-            ],
-            "next": {
-              "adult": 250,
-              "children": [
-                0,
-                200
-              ]
-            }
+            ]
           }
         ]
       }
-    ],
-    "change": {
-      "from": "2027-01-01",
-      "label": "ab 1. Januar 2027"
-    }
+    ]
   }
 }

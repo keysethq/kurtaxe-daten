@@ -136,28 +136,6 @@
       "url": "https://keyset.cloud/kurtaxe/bad-saeckingen/"
     },
     {
-      "slug": "bad-staffelstein",
-      "name": "Bad Staffelstein",
-      "ags": "09478165",
-      "kind": "kurtaxe",
-      "from": "2027-01-01",
-      "adultCents": {
-        "before": 250,
-        "after": 300
-      },
-      "familyWeekCents": {
-        "before": 3500,
-        "after": 4200
-      },
-      "text": "Ab dem 1. Januar 2027 steigt der Kurbeitrag auf 3,00 € für Erwachsene und 2,50 € für Jugendliche im Kurbezirk I sowie auf 2,50 € für Erwachsene und 2,00 € für Jugendliche im Kurbezirk II.",
-      "quote": "Diese Satzung tritt am 1.1.2027 in Kraft.",
-      "source": {
-        "title": "Adam-Riese-Bote der Stadt Bad Staffelstein vom 19.11.2026: Änderung der Satzung für die Erhebung eines Kurbeitrages (KBS), in Kraft ab 01.01.2027",
-        "url": "https://www.bad-staffelstein.de/de-wAssets/docs/pdf/bad-kurier/2026-11-19_ar-bote.pdf"
-      },
-      "url": "https://keyset.cloud/kurtaxe/bad-staffelstein/"
-    },
-    {
       "slug": "bad-steben",
       "name": "Bad Steben",
       "ags": "09475112",
@@ -560,6 +538,18 @@
       }
     },
     {
+      "slug": "bad-staffelstein",
+      "name": "Bad Staffelstein",
+      "ags": "09478165",
+      "from": "2027-01-01",
+      "text": "Im Kurbezirk I zahlen Erwachsene 3,00 € (bisher 2,50 €) und Jugendliche von 14 bis 17 Jahren 2,50 € (bisher 1,75 €), im Kurbezirk II 2,50 € (bisher 2,00 €) und 2,00 € (bisher 1,50 €); berechnet wird dann für höchstens 28 statt 21 Tage im Jahr.",
+      "quote": "Diese Satzung tritt am 1.1.2027 in Kraft.",
+      "source": {
+        "title": "Adam-Riese-Bote, Amtliches Mitteilungsblatt der Stadt Bad Staffelstein, vom 19.11.2026: Wortlaut der Änderungen der Kurbeitragssatzung (KBS) und der Fremdenverkehrsbeitragssatzung, in Kraft ab 01.01.2027",
+        "url": "https://www.bad-staffelstein.de/de-wAssets/docs/pdf/bad-kurier/2026-11-19_ar-bote.pdf"
+      }
+    },
+    {
       "slug": "furtwangen-im-schwarzwald",
       "name": "Stadt Furtwangen im Schwarzwald",
       "ags": "08326017",
@@ -569,6 +559,18 @@
       "source": {
         "title": "Satzung über die Erhebung einer Kurtaxe (Kurtaxesatzung) der Stadt Furtwangen im Schwarzwald, zuletzt geändert am 23.06.2026, in Kraft ab 01.01.2027 (Ortsrecht-Seite, eingestellt 25.09.2026)",
         "url": "https://www.furtwangen.de/fileadmin/Website/Dateien/2_Rathaus_Service/Ortsrecht/Satzung_%C3%BCber_die_Erhebung_einer_Kurtaxe__2_.pdf"
+      }
+    },
+    {
+      "slug": "glottertal",
+      "name": "Glottertal",
+      "ags": "08315041",
+      "from": "2027-01-01",
+      "text": "eine neue Satzung mit ganzjährig 3,00 € je Person und Tag einschließlich 7 % Umsatzsteuer statt 2,10 €; Passanten mit einer Übernachtung sind dann nicht mehr befreit, die Ermäßigung bei einem Heilverfahren steigt von 15 auf 33,33 %, und die Ermäßigung für Gäste mit geringen Einkünften entfällt.",
+      "quote": "Diese Satzung tritt am 01.01.2027 in Kraft. Gleichzeitig treten die Kurtaxesatzung vom 28.10.2021 sowie die Satzungen zur Änderung der Kurtaxesatzung vom 16.05.2024 und 27.11.2025 außer Kraft.",
+      "source": {
+        "title": "Satzung über die Erhebung einer Kurtaxe (Kurtaxesatzung) der Gemeinde Glottertal, Neufassung, Gemeinderatsbeschluss und Ausfertigung vom 15.10.2026, in Kraft ab 01.01.2027",
+        "url": "https://www.gemeinde-glottertal.de/eip/eip_media.php?f=020.09+-+Satzungen+-+Satzung+uber+die+Erhebung+einer+Kurtaxe+%28Kurtaxesatzung%29+ab+01.01.2027+-+10.11..pdf&m=422&i=28&fl=53286068&d=7b9"
       }
     },
     {
