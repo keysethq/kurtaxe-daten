@@ -15,7 +15,7 @@
       "kind": "municipality",
       "inForce": "2026-07-01",
       "sha256": "9ab9dd1c53a65c03f6e87e44fb4d2c24316aac51616e475e701547525747b5ff",
-      "verifiedOn": "2026-11-30",
+      "verifiedOn": "2026-12-07",
       "changedOn": "2026-10-14"
     },
     "seite": {
@@ -24,7 +24,7 @@
       "kind": "municipality",
       "inForce": "2026-07-01",
       "sha256": "67442aa1a1645858e4432ad22757a1cd13ad1d45b2f7754eb2b1ad9306dcd158",
-      "verifiedOn": "2026-11-30",
+      "verifiedOn": "2026-12-07",
       "changedOn": "2026-11-23",
       "hashOf": "text"
     },
@@ -33,7 +33,7 @@
       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/Kurzzeitvermietung/_func/Area-Liste-xls.html?nn=686258",
       "kind": "federal",
       "sha256": "7f933e999019720023f3efcb832586f684c8164ecfae17b86701bd527113307b",
-      "verifiedOn": "2026-11-30",
+      "verifiedOn": "2026-12-07",
       "changedOn": "2026-11-02"
     }
   },

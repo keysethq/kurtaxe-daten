@@ -15,7 +15,7 @@
       "kind": "municipality",
       "inForce": "2020-07-04",
       "sha256": "801013af7752f61c206548357d1771d933443fafa07b0f84a34d41b494a03562",
-      "verifiedOn": "2026-11-30",
+      "verifiedOn": "2026-12-07",
       "changedOn": "2026-10-15"
     },
     "auskunft": {
@@ -25,14 +25,14 @@
       "text": "Laut unserer Kurbeitragssatzung vom 19.09.2019 zahlen Kinder bis 5 Jahre nichts, Kinder von 6 - 15 zahlen 1,50 € pro ÜN\nund ab dem 16. Geburtstag zahlen sie den vollen Preis von 3,00 € pro ÜN.",
       "changedOn": "2026-11-17",
       "sha256": "221ef60e466285e4809e17f54178fa823e2972a16300233efb30bc6611048a0f",
-      "verifiedOn": "2026-11-30"
+      "verifiedOn": "2026-12-07"
     },
     "bnetza": {
       "title": "Bundesnetzagentur, Gebiete mit Registrierungsverfahren für Kurzzeitvermietung",
       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/Kurzzeitvermietung/_func/Area-Liste-xls.html?nn=686258",
       "kind": "federal",
       "sha256": "7f933e999019720023f3efcb832586f684c8164ecfae17b86701bd527113307b",
-      "verifiedOn": "2026-11-30",
+      "verifiedOn": "2026-12-07",
       "changedOn": "2026-11-02"
     }
   },

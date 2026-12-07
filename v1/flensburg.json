@@ -15,7 +15,7 @@
       "kind": "municipality",
       "inForce": "2026-10-01",
       "sha256": "3fca6bf08eec536080b6d206d21bd14a69e35d6fd7c2a7b7d0ead08f0f144acd",
-      "verifiedOn": "2026-11-30",
+      "verifiedOn": "2026-12-07",
       "changedOn": "2026-10-15"
     },
     "nachtrag": {
@@ -24,7 +24,7 @@
       "kind": "gazette",
       "inForce": "2026-10-01",
       "sha256": "e725f887b4ea68a0ab6c17c0e6534318c5ef05d91b7c060df3a6cf7947f285b4",
-      "verifiedOn": "2026-11-30",
+      "verifiedOn": "2026-12-07",
       "changedOn": "2026-10-15",
       "ocr": [
         {
@@ -40,7 +40,7 @@
       "kind": "municipality",
       "inForce": "2026-10-01",
       "sha256": "7d96f903f3781b4b1686e5854208f7c6d671070c94ea7df0f5716e3b20a0a66a",
-      "verifiedOn": "2026-11-30",
+      "verifiedOn": "2026-12-07",
       "changedOn": "2026-11-16"
     },
     "bnetza": {
@@ -49,7 +49,7 @@
       "kind": "federal",
       "changedOn": "2026-11-02",
       "sha256": "7f933e999019720023f3efcb832586f684c8164ecfae17b86701bd527113307b",
-      "verifiedOn": "2026-11-30"
+      "verifiedOn": "2026-12-07"
     }
   },
   "levy": null,

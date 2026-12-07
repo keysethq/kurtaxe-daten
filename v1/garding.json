@@ -16,7 +16,7 @@
       "inForce": "2024-01-01",
       "changedOn": "2026-10-15",
       "sha256": "fb965a72134aa2ddc635b1bfa77f1a66980d8a7a401e05ac16a4dfa076a87194",
-      "verifiedOn": "2026-11-30",
+      "verifiedOn": "2026-12-07",
       "ocr": [
         {
           "where": "businessLevy.payer",
@@ -159,9 +159,9 @@
       "title": "Amt Eiderstedt, Ortsrecht / Satzungen der Stadt Garding",
       "url": "https://www.amt-eiderstedt.de/Amt-und-Gemeinden/Gemeinden/Garding/Ortsrecht-Satzungen/",
       "kind": "municipality",
-      "changedOn": "2026-11-30",
-      "sha256": "28358a76510f425f45b4a56781297ff0eb8d2078911a920fb64539ee54aeb8d7",
-      "verifiedOn": "2026-11-30"
+      "changedOn": "2026-12-07",
+      "sha256": "ca2e68a3bd0473e7d4952858e8bc50b3b1eb078878d49235cd0cc5dad4ec4a7b",
+      "verifiedOn": "2026-12-07"
     },
     "bnetza": {
       "title": "Bundesnetzagentur, Gebiete mit Registrierungsverfahren für Kurzzeitvermietung",
@@ -169,7 +169,7 @@
       "kind": "federal",
       "changedOn": "2026-11-02",
       "sha256": "7f933e999019720023f3efcb832586f684c8164ecfae17b86701bd527113307b",
-      "verifiedOn": "2026-11-30"
+      "verifiedOn": "2026-12-07"
     }
   },
   "levy": null,

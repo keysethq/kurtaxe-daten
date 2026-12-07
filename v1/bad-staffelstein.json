@@ -15,7 +15,7 @@
       "kind": "municipality",
       "inForce": "2023-07-01",
       "sha256": "25f26b0078f03b92faae83586ee532a954081fce0b30d86474b5bea14ab835bb",
-      "verifiedOn": "2026-12-01",
+      "verifiedOn": "2026-12-07",
       "changedOn": "2026-10-14"
     },
     "bote2027": {
@@ -24,7 +24,7 @@
       "kind": "municipality",
       "inForce": "2027-01-01",
       "sha256": "1e47a27fd0f18500d1c6489ca63e979a238c5a6bddb9cd4114839940eb19231f",
-      "verifiedOn": "2026-12-01",
+      "verifiedOn": "2026-12-07",
       "changedOn": "2026-11-27"
     },
     "bekanntmachung": {
@@ -32,7 +32,7 @@
       "url": "https://www.bad-staffelstein.de/de-wAssets/docs/pdf/rathaus/amtstafel/bek_dritte_aenderung_kurbeitrag.pdf",
       "kind": "gazette",
       "sha256": "735384f5d5f2cb025f7aeef86152948ac267cc30014b8012e96d43c914020556",
-      "verifiedOn": "2026-12-01",
+      "verifiedOn": "2026-12-07",
       "changedOn": "2026-12-01"
     },
     "fvbBekanntmachung": {
@@ -40,7 +40,7 @@
       "url": "https://www.bad-staffelstein.de/de-wAssets/docs/pdf/rathaus/amtstafel/bek_dritte_aenderung_fremdenverkehrsbeitrag.pdf",
       "kind": "gazette",
       "sha256": "393ba8b27407f6973f047815a9999339df446ed664aca71942982218d00943b3",
-      "verifiedOn": "2026-12-01",
+      "verifiedOn": "2026-12-07",
       "changedOn": "2026-12-01"
     },
     "bnetza": {
@@ -48,7 +48,7 @@
       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/Kurzzeitvermietung/_func/Area-Liste-xls.html?nn=686258",
       "kind": "federal",
       "sha256": "7f933e999019720023f3efcb832586f684c8164ecfae17b86701bd527113307b",
-      "verifiedOn": "2026-12-01",
+      "verifiedOn": "2026-12-07",
       "changedOn": "2026-11-02"
     },
     "fvb": {
@@ -58,7 +58,7 @@
       "inForce": "1991-01-01",
       "changedOn": "2026-10-15",
       "sha256": "78a353ab17664f8020771364b2838d6565c5d3f17e5f575cf727adbd08024916",
-      "verifiedOn": "2026-12-01"
+      "verifiedOn": "2026-12-07"
     }
   },
   "levy": {

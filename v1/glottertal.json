@@ -15,7 +15,7 @@
       "kind": "statute",
       "inForce": "2022-01-01",
       "sha256": "0ffe00ca269e38bff12d2b9bb1699fba26f7bc3c1548c7cf14447b0ee7fcc620",
-      "verifiedOn": "2026-12-01",
+      "verifiedOn": "2026-12-07",
       "changedOn": "2026-12-01",
       "ocr": [
         {
@@ -154,7 +154,7 @@
       "kind": "statute",
       "inForce": "2025-01-01",
       "sha256": "f890b389feebdf8c416f812abd5d75c714bed1e4c7e6886653da79cfdad2963b",
-      "verifiedOn": "2026-12-01",
+      "verifiedOn": "2026-12-07",
       "changedOn": "2026-10-15",
       "ocr": [
         {
@@ -170,7 +170,7 @@
       "kind": "statute",
       "inForce": "2026-01-01",
       "sha256": "a6b0b393d0bec091525e17f3691446ed6a546e8a6c211bc22bb1636048413dca",
-      "verifiedOn": "2026-12-01",
+      "verifiedOn": "2026-12-07",
       "changedOn": "2026-10-15",
       "ocr": [
         {
@@ -186,7 +186,7 @@
       "kind": "statute",
       "inForce": "2027-01-01",
       "sha256": "d0eb3f4b05dbae1e786f42ddb7a53d688f14bb66532474ed1df73ed40207d992",
-      "verifiedOn": "2026-12-01",
+      "verifiedOn": "2026-12-07",
       "changedOn": "2026-12-01",
       "ocr": [
         {
@@ -236,7 +236,7 @@
       "url": "https://www.gemeinde-glottertal.de/de/amtsblatt/?file=449&id=450",
       "kind": "gazette",
       "sha256": "07c6cd3bfef10b2b4871b8ff6b59ae5a04d3faae4c32170457ff7bd4e55a2d32",
-      "verifiedOn": "2026-12-01",
+      "verifiedOn": "2026-12-07",
       "changedOn": "2026-12-01"
     },
     "bnetza": {
@@ -244,7 +244,7 @@
       "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/Kurzzeitvermietung/_func/Area-Liste-xls.html?nn=686258",
       "kind": "federal",
       "sha256": "7f933e999019720023f3efcb832586f684c8164ecfae17b86701bd527113307b",
-      "verifiedOn": "2026-12-01",
+      "verifiedOn": "2026-12-07",
       "changedOn": "2026-11-02"
     },
     "fvb": {
@@ -253,7 +253,7 @@
       "kind": "statute",
       "inForce": "1999-01-01",
       "sha256": "17fd79ef0258677eb654a8e1637a80d2fd3733ec341825b92cdcc96c0a1969e9",
-      "verifiedOn": "2026-12-01",
+      "verifiedOn": "2026-12-07",
       "changedOn": "2026-10-15"
     },
     "fvbAe": {
@@ -262,7 +262,7 @@
       "kind": "statute",
       "inForce": "2006-01-01",
       "sha256": "4b91513b753e182b9c9c3488f691a9e015a22fb06f850debcb8d4a4ea9122b17",
-      "verifiedOn": "2026-12-01",
+      "verifiedOn": "2026-12-07",
       "changedOn": "2026-10-15"
     },
     "fvb2027": {
@@ -271,7 +271,7 @@
       "kind": "statute",
       "inForce": "2027-01-01",
       "sha256": "fd0375652203187538cbd8920d46018788a3e7dea85ce6586871135dfd34fc8e",
-      "verifiedOn": "2026-12-01",
+      "verifiedOn": "2026-12-07",
       "changedOn": "2026-12-01",
       "ocr": [
         {
