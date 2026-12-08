@@ -1,0 +1,283 @@
+{
+  "license": "https://creativecommons.org/licenses/by/4.0/deed.de",
+  "attribution": "Keyset, keyset.cloud/kurtaxe",
+  "version": 1,
+  "slug": "wenningstedt-braderup",
+  "name": "Gemeinde Wenningstedt-Braderup (Sylt)",
+  "short": "Wenningstedt-Braderup",
+  "ags": "01054149",
+  "state": "Schleswig-Holstein",
+  "district": "Nordfriesland",
+  "sources": {
+    "satzung": {
+      "title": "Satzung der Gemeinde Wenningstedt-Braderup (Sylt) über die Erhebung einer Kurabgabe (Kurabgabensatzung) vom 06.01.2014 in der Fassung der I. Nachtragssatzung vom 22.12.2016",
+      "url": "https://amtlandschaftsylt.de/images/Satzungen2013/2017/wenningstedt/kurabgabe%2022122016_Optimized.pdf",
+      "kind": "statute",
+      "inForce": null,
+      "sha256": "babeafb51b4c97dac7010c326d670291508dfc593e22e6cf766cf53d44d4117d",
+      "verifiedOn": "2026-12-08",
+      "changedOn": "2026-10-15",
+      "ocr": [
+        {
+          "where": "periods[0].children[0]",
+          "page": 2,
+          "reading": "Personen bis zur Vollendung des 18. Lebensjahres, wenn sie sich als mitreisende Familienangehörige mindestens einer abgabenpflichtigen Person im Erhebungsgebiet aufhalten"
+        },
+        {
+          "where": "periods[1].children[0]",
+          "page": 2,
+          "reading": "Personen bis zur Vollendung des 18. Lebensjahres, wenn sie sich als mitreisende Familienangehörige mindestens einer abgabenpflichtigen Person im Erhebungsgebiet aufhalten"
+        },
+        {
+          "where": "exemptions[0]",
+          "page": 2,
+          "reading": "Teilnehmerinnen und Teilnehmer an Tagungen, Kongressen und Lehrgängen, wenn der Aufenthalt drei Tage (zwei Übernachtungen) nicht überschreitet und soweit sie die Kureinrichtungen nicht in Anspruch nehmen"
+        },
+        {
+          "where": "exemptions[1]",
+          "page": 2,
+          "reading": "Handelsvertreter, Geschäftsreisende und andere Personen, solange sie sich zur Ausübung ihres Berufs im Erhebungsgebiet aufhalten, soweit sie die Kureinrichtungen nicht in Anspruch nehmen"
+        },
+        {
+          "where": "exemptions[2]",
+          "page": 2,
+          "reading": "bettlägerige Kranke, verletzte und pflegebedürftige Personen, die nicht in der Lage sind, die Kureinrichtungen in Anspruch zu nehmen"
+        },
+        {
+          "where": "exemptions[3]",
+          "page": 6,
+          "reading": "von schwerbehinderten Personen, die wegen ihrer Behinderung auf ständige Begleitung angewiesen sind, sind von der Kurabgabenpflicht befreit."
+        },
+        {
+          "where": "remarks[0]",
+          "page": 5,
+          "reading": "Schwerbehinderte Personen, die einen Grad der Behinderung von 80 % oder mehr nachweisen können, erhalten auf Antrag eine Ermäßigung der Kurabgabe von 20 %."
+        },
+        {
+          "where": "remarks[1]",
+          "page": 4,
+          "reading": "der Tourismus-Service Wenningstedt-Braderup GmbH & Co. KG übermitteln, erhalten eine Vergütung in Höhe von 5% der abgeführten Kurabgabe."
+        },
+        {
+          "where": "remarks[2]",
+          "page": 4,
+          "reading": "per Fax oder schriftlich nach den Vorgaben der Tourismus-Service Wenningstedt-Braderup GmbH & Co. KG übermitteln, erhalten eine Vergütung in Höhe von 2,5% der abgeführten Kurabgabe."
+        },
+        {
+          "where": "remarks[3]",
+          "page": 5,
+          "reading": "eine Jahreskurabgabe zu entrichten, die das 28fache des Kurabgabentagessatzes nach Abs. 1 Satz 1 lit. a) beträgt"
+        },
+        {
+          "where": "remarks[4]",
+          "page": 6,
+          "reading": "so wird die entrichtete Kurabgabe auf Antrag anteilig erstattet. Dies erfolgt durch die Beherbergerin oder den Beherberger"
+        },
+        {
+          "where": "remarks[5]",
+          "page": 7,
+          "reading": "Die Beherbergerinnen und Beherberger haften für die rechtzeitige und vollständige Einziehung der Kurabgabe von den abgabenpflichtigen Personen, die bei ihnen übernachten. Sie haften auch für die vollständige und rechtzeitige Entrichtung der eingezogenen Abgaben an die Gemeinde."
+        },
+        {
+          "where": "hostDuty",
+          "page": 3,
+          "reading": "Die Beherbergerinnen und Beherberger haben die Kurabgabe einzuziehen und an die Gemeinde abzuführen."
+        }
+      ]
+    },
+    "nachtrag2": {
+      "title": "II. Nachtragssatzung zur Satzung der Gemeinde Wenningstedt-Braderup (Sylt) über die Erhebung einer Kurabgabe vom 23.06.2020",
+      "url": "https://amtlandschaftsylt.de/images/Satzungen2013/2017/wenningstedt/2_Nachtrag_Kurabgabe.pdf",
+      "kind": "statute",
+      "inForce": "2020-07-01",
+      "sha256": "f2c98ac7d90f369981e9f2d2cdfdb1837ff5ad83fa812fe57444ef48726a3d14",
+      "verifiedOn": "2026-12-08",
+      "changedOn": "2026-12-08",
+      "ocr": [
+        {
+          "where": "periods[0].adult",
+          "page": 1,
+          "reading": "in der Zeit vom 01. Mai bis zum 30. September für jede kurabgabenpflichtige Person 3,00 Euro inkl. der jeweils gültigen Umsatzsteuer"
+        },
+        {
+          "where": "periods[1].adult",
+          "page": 1,
+          "reading": "in der übrigen Zeit des Jahres für jede kurabgabenpflichtige Person 1,50 Euro inkl. der jeweils gültigen Umsatzsteuer"
+        }
+      ]
+    },
+    "bnetza": {
+      "title": "Bundesnetzagentur, Gebiete mit Registrierungsverfahren für Kurzzeitvermietung",
+      "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/Kurzzeitvermietung/_func/Area-Liste-xls.html?nn=686258",
+      "kind": "federal",
+      "sha256": "7f933e999019720023f3efcb832586f684c8164ecfae17b86701bd527113307b",
+      "verifiedOn": "2026-12-08",
+      "changedOn": "2026-11-02"
+    },
+    "auskunft": {
+      "title": "Schriftliche Auskunft des Tourismus-Service Wenningstedt-Braderup",
+      "kind": "answer",
+      "receivedOn": "2026-11-27",
+      "text": "Die angegebene Satzung ist die letzte Fassung.\n\nDie Kurabgabe wird im System pro Übernachtung berechnet, z.B. 20.11. - 27.11. = 7 Tage Kurabgabe fällig. Die Kurkarte ist aber am An-/Abreisetag gültig - also 8 Tage.",
+      "changedOn": "2026-12-08",
+      "sha256": "4d19385d8c444bd8a0d7054f5ec07ff82a1d196100d6c0f431de6e75eb5397e8",
+      "verifiedOn": "2026-12-08"
+    }
+  },
+  "levy": {
+    "name": "Kurabgabe",
+    "source": "satzung",
+    "counting": {
+      "countsDepartureDay": false,
+      "quote": "Die Kurabgabe wird im System pro Übernachtung berechnet, z.B. 20.11. - 27.11. = 7 Tage Kurabgabe fällig.",
+      "source": "auskunft"
+    },
+    "periods": [
+      {
+        "label": "Hauptsaison",
+        "ranges": [
+          {
+            "from": "05-01",
+            "to": "09-30"
+          }
+        ],
+        "adult": {
+          "cents": 300,
+          "quote": "in der Zeit vom 01. Mai bis zum 30. September für jede kurabgabenpflichtige Person 3,00 Euro inkl. der jeweils gültigen Umsatzsteuer",
+          "source": "nachtrag2"
+        },
+        "children": [
+          {
+            "underAge": 18,
+            "cents": 0,
+            "quote": "Personen bis zur Vollendung des 18. Lebensjahres, wenn sie sich als mitreisende Familienangehörige mindestens einer abgabenpflichtigen Person im Erhebungsgebiet aufhalten"
+          }
+        ]
+      },
+      {
+        "label": "Übrige Zeit",
+        "ranges": [
+          {
+            "from": "10-01",
+            "to": "04-30"
+          }
+        ],
+        "adult": {
+          "cents": 150,
+          "quote": "in der übrigen Zeit des Jahres für jede kurabgabenpflichtige Person 1,50 Euro inkl. der jeweils gültigen Umsatzsteuer",
+          "source": "nachtrag2"
+        },
+        "children": [
+          {
+            "underAge": 18,
+            "cents": 0,
+            "quote": "Personen bis zur Vollendung des 18. Lebensjahres, wenn sie sich als mitreisende Familienangehörige mindestens einer abgabenpflichtigen Person im Erhebungsgebiet aufhalten"
+          }
+        ]
+      }
+    ],
+    "maxNights": null,
+    "exemptions": [
+      {
+        "text": "Teilnehmer an Tagungen, Kongressen und Lehrgängen bis zu drei Tagen, wenn sie die Kureinrichtungen nicht nutzen",
+        "quote": "Teilnehmerinnen und Teilnehmer an Tagungen, Kongressen und Lehrgängen, wenn der Aufenthalt drei Tage (zwei Übernachtungen) nicht überschreitet und soweit sie die Kureinrichtungen nicht in Anspruch nehmen"
+      },
+      {
+        "text": "Handelsvertreter, Geschäftsreisende und andere Personen im Beruf, wenn sie die Kureinrichtungen nicht nutzen",
+        "quote": "Handelsvertreter, Geschäftsreisende und andere Personen, solange sie sich zur Ausübung ihres Berufs im Erhebungsgebiet aufhalten, soweit sie die Kureinrichtungen nicht in Anspruch nehmen"
+      },
+      {
+        "text": "Bettlägerige Kranke, Verletzte und Pflegebedürftige, die die Kureinrichtungen nicht nutzen können",
+        "quote": "bettlägerige Kranke, verletzte und pflegebedürftige Personen, die nicht in der Lage sind, die Kureinrichtungen in Anspruch zu nehmen"
+      },
+      {
+        "text": "Begleitpersonen von schwerbehinderten Menschen, die auf ständige Begleitung angewiesen sind",
+        "quote": "von schwerbehinderten Personen, die wegen ihrer Behinderung auf ständige Begleitung angewiesen sind, sind von der Kurabgabenpflicht befreit."
+      }
+    ],
+    "remarks": [
+      {
+        "text": "Menschen mit einem Grad der Behinderung ab 80 erhalten auf Antrag 20 % Ermäßigung.",
+        "quote": "Schwerbehinderte Personen, die einen Grad der Behinderung von 80 % oder mehr nachweisen können, erhalten auf Antrag eine Ermäßigung der Kurabgabe von 20 %."
+      },
+      {
+        "text": "Wer die Kurabgabe innerhalb von 14 Tagen nach der Abreise abführt und die Meldung digital übermittelt, erhält 5 % der abgeführten Kurabgabe als Vergütung.",
+        "quote": "der Tourismus-Service Wenningstedt-Braderup GmbH & Co. KG übermitteln, erhalten eine Vergütung in Höhe von 5% der abgeführten Kurabgabe."
+      },
+      {
+        "text": "Bei Meldung per Fax oder schriftlich beträgt die Vergütung 2,5 %.",
+        "quote": "per Fax oder schriftlich nach den Vorgaben der Tourismus-Service Wenningstedt-Braderup GmbH & Co. KG übermitteln, erhalten eine Vergütung in Höhe von 2,5% der abgeführten Kurabgabe."
+      },
+      {
+        "text": "Statt der Tage können Gäste eine Jahreskurabgabe zahlen, das 28fache des Tagessatzes der Hauptsaison.",
+        "quote": "eine Jahreskurabgabe zu entrichten, die das 28fache des Kurabgabentagessatzes nach Abs. 1 Satz 1 lit. a) beträgt"
+      },
+      {
+        "text": "Bei vorzeitiger Abreise wird die entrichtete Kurabgabe auf Antrag anteilig erstattet, und zwar über deine Abrechnung als Beherberger.",
+        "quote": "so wird die entrichtete Kurabgabe auf Antrag anteilig erstattet. Dies erfolgt durch die Beherbergerin oder den Beherberger"
+      },
+      {
+        "text": "Du haftest für die rechtzeitige und vollständige Einziehung und Abführung der Kurabgabe.",
+        "quote": "Die Beherbergerinnen und Beherberger haften für die rechtzeitige und vollständige Einziehung der Kurabgabe von den abgabenpflichtigen Personen, die bei ihnen übernachten. Sie haften auch für die vollständige und rechtzeitige Entrichtung der eingezogenen Abgaben an die Gemeinde."
+      }
+    ],
+    "hostDuty": {
+      "text": "Wer Gäste beherbergt, zieht die Kurabgabe ein und führt sie an die Gemeinde ab.",
+      "quote": "Die Beherbergerinnen und Beherberger haben die Kurabgabe einzuziehen und an die Gemeinde abzuführen."
+    },
+    "deadline": null,
+    "reporting": null
+  },
+  "lodgingTax": null,
+  "registration": {
+    "required": false,
+    "source": "bnetza",
+    "asOf": "2026-10-26",
+    "quote": "Stand: 26.10.2026"
+  },
+  "checked": {
+    "on": "2026-10-15",
+    "by": "agent"
+  },
+  "ocrCompared": {
+    "on": "2026-12-08",
+    "by": "agent"
+  },
+  "url": "https://keyset.cloud/kurtaxe/wenningstedt-braderup/",
+  "calculation": {
+    "countsDepartureDay": false,
+    "maxDays": null,
+    "maxPerStay": null,
+    "childLimits": [
+      18
+    ],
+    "periods": [
+      {
+        "label": "Hauptsaison",
+        "ranges": [
+          [
+            "05-01",
+            "09-30"
+          ]
+        ],
+        "adult": 300,
+        "children": [
+          0
+        ]
+      },
+      {
+        "label": "Übrige Zeit",
+        "ranges": [
+          [
+            "10-01",
+            "04-30"
+          ]
+        ],
+        "adult": 150,
+        "children": [
+          0
+        ]
+      }
+    ]
+  }
+}
